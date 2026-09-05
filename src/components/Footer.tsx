@@ -1,7 +1,7 @@
 import { Clock3, Landmark, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { pt } from "../lib/content";
 import { useLanguage } from "../lib/LanguageContext";
-import { EMAIL, PHONE_DISPLAY, telHref } from "../lib/contact";
+import { ADDRESS, EMAIL, PHONE_DISPLAY, telHref } from "../lib/contact";
 import { Logo } from "./Header";
 
 export default function Footer() {
@@ -46,7 +46,7 @@ export default function Footer() {
               <Mail className="h-4 w-4 shrink-0 text-mint-400" /> {EMAIL}
             </p>
             <p className="flex items-start gap-2.5">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-mint-400" /> 24 rue de la Boétie, 75008 Paris
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-mint-400" /> {ADDRESS}
             </p>
           </div>
         </div>

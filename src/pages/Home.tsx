@@ -10,7 +10,6 @@ import {
   LockKeyhole,
   Quote,
   ShieldCheck,
-  Star,
   UserCheck,
   Zap,
 } from "lucide-react";
@@ -54,21 +53,27 @@ export default function Home() {
         <meta property="og:title" content={pt(lang, "home.title")} />
         <meta property="og:description" content={pt(lang, "home.ogDesc")} />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://pretnova.example" />
-        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:url" content="https://pretnova.es" />
+        <meta property="og:locale" content="es_ES" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "FinancialService",
           name: "Prêt Nova",
           description: "Simulateur et intermédiation en crédit à la consommation.",
-          url: "https://pretnova.example",
-          areaServed: "EU",
-          feesAndCommissionsSpecification: "https://pretnova.example/information-precontractuelle",
+          url: "https://pretnova.es",
+          areaServed: ["ES", "EU"],
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Zaragoza",
+            addressCountry: "ES",
+          },
+          feesAndCommissionsSpecification: "https://pretnova.es/information-precontractuelle",
           contactPoint: {
             "@type": "ContactPoint",
             telephone: "+34-742-008-4822",
             contactType: "customer service",
-            availableLanguage: ["French"],
+            availableLanguage: ["Spanish", "French"],
+            hoursAvailable: "Mo-Sa 09:00-19:00",
           },
           offers: {
             "@type": "LoanOrCredit",
@@ -149,18 +154,10 @@ export default function Home() {
                     {t.initials}
                   </span>
                 ))}
-                <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-white bg-nova-600 text-[11px] font-bold text-white">
-                  +42k
-                </span>
               </div>
               <div>
-                <div className="flex items-center gap-1">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
-                  ))}
-                  <span className="ml-1 text-sm font-bold text-nova-950">4,8/5</span>
-                </div>
-                <p className="text-xs text-slate-500">{pt(lang, "home.socialProof")}</p>
+                <p className="text-sm font-bold text-nova-950">{pt(lang, "home.socialProof")}</p>
+                <p className="text-xs text-slate-500">{pt(lang, "rev.disclaimer")}</p>
               </div>
             </div>
           </div>
@@ -381,7 +378,7 @@ export default function Home() {
           </div>
           <div className="reveal">
             <Eyebrow>{pt(lang, "home.transpEyebrow")}</Eyebrow>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-ext-4xl">
               {pt(lang, "home.transpTitle")}
             </h2>
             <p className="mt-4 text-lg text-slate-600">
@@ -412,7 +409,7 @@ export default function Home() {
             {pt(lang, "home.revTitle")}
           </h2>
           <p className="reveal mt-4 text-slate-600">
-            {pt(lang, "home.revText")} <strong className="text-nova-950">4,8/5</strong> {pt(lang, "home.revText2")}
+            {pt(lang, "home.revText")} {pt(lang, "home.revText2")}
           </p>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -524,3 +521,4 @@ export default function Home() {
     </main>
   );
 }
+

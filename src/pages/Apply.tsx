@@ -108,7 +108,7 @@ export default function Apply() {
     email: "",
     phone: "",
     birth: "",
-    country: detected.name,
+    country: detected.name || "Espagne",
     city: "",
     employment: "cdi",
     seniority: "1 à 3 ans",
@@ -303,6 +303,7 @@ export default function Apply() {
               <p className="mt-3 text-sm text-slate-600">
                 {pt(lang, "apply.monthlyStudied")} <strong>{euro(sim.monthly)}</strong> · TAEG {nf(sim.taeg, 1)} %
               </p>
+              <p className="mt-2 text-xs text-slate-500">{pt(lang, "apply.confirmEmail")}</p>
             </div>
             <a
               href="index.html"
@@ -321,7 +322,7 @@ export default function Apply() {
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a
                   href={whatsappUrl(
-                    `Bonjour, je viens de soumettre une demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} de ${euro(form.amount, 0)} sur ${form.months} mois.\n\nRéf. dossier : NOVA-${refNumber}\nMensualité : ${euro(sim.monthly)}\nMTIC : ${euro(sim.mtic)}\nTAEG : ${nf(sim.taeg, 1)} %\n\nPièces jointes :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter à ${form.email} ou au ${form.phone}.`
+                    `Hola, acabo de enviar una solicitud (ref. ${refNumber}). No enviaré DNI por este chat.`,
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -332,8 +333,8 @@ export default function Apply() {
                 </a>
                 <a
                   href={`mailto:?subject=${encodeURIComponent(`Demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} - Nova`)}&body=${encodeURIComponent(
-                    `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : NOVA-${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nPièces jointes à ajouter :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter.\nCordialement`
-                  )}
+                    `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : NOVA-${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nNo enviaré documentos de identidad por correo. Esperaré el canal seguro.\n\nGracias.`
+                  )}`}
                   className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition hover:-translate-y-0.5 hover:bg-rose-700"
                 >
                   <Mail className="h-4 w-4" />
@@ -595,7 +596,7 @@ export default function Apply() {
                       id="city"
                       value={form.city}
                       onChange={(e) => set("city", e.target.value)}
-                      placeholder="Lyon"
+                      placeholder="Zaragoza"
                       className={field("city")}
                     />
                     <Err k="city" />
@@ -731,7 +732,7 @@ export default function Apply() {
                     Pièces justificatives
                   </p>
                   <p className="mt-1 text-xs text-slate-500">
-                    Formats acceptés : JPG, PNG, PDF. Vous pouvez prendre les photos directement depuis votre téléphone.
+                    {pt(lang, "apply.docsNote")}
                   </p>
                   <div className="mt-4 grid gap-4 sm:grid-cols-3">
                     <FileUpload

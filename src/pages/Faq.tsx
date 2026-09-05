@@ -26,7 +26,7 @@ export default function Faq() {
         <meta property="og:description" content={pt(lang, "faq.ogDesc")} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://pretnova.example/faq" />
-        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:locale" content="es_ES" />
       </Helmet>
 
       {/* Hero */}
@@ -107,8 +107,8 @@ export default function Faq() {
                   {pt(lang, "faq.contactText")}
                 </p>
                 <div className="mt-6 space-y-2.5 text-sm">
-                  <p><span className="font-semibold text-nova-800">{pt(lang, "faq.phone")}</span> +34 742 008 4822</p>
-                  <p><span className="font-semibold text-nova-800">{pt(lang, "faq.email")}</span> bonjour@pretnova.example</p>
+                  <p><span className="font-semibold text-nova-800">{pt(lang, "faq.phone")}</span> {PHONE_DISPLAY}</p>
+                  <p><span className="font-semibold text-nova-800">{pt(lang, "faq.email")}</span> {EMAIL}</p>
                 </div>
                 <a
                   href="demande.html"

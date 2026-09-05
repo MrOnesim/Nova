@@ -6,22 +6,22 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Simulateur de prêt personnel en ligne",
     "home.metaDesc":
-      "Simulateur de prêt personnel en ligne : de 1 000 € à 75 000 € à taux fixe. Réponse en 30 minutes, sécurisé, transparent et conçu pour la zone Euro.",
+      "Simulateur de prêt personnel en ligne : de 1 000 € à 75 000 € à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
     "home.ogDesc":
-      "Simulez et obtenez votre prêt personnel en ligne. De 1 000 € à 75 000 €, réponse en 30 minutes, sans engagement.",
-    "home.eyebrow": "Crédit responsable en zone Euro",
+      "Simulez votre prêt personnel en ligne. De 1 000 € à 75 000 €, réponse sous 1 jour ouvré, sans engagement.",
+    "home.eyebrow": "Crédit responsable · España y zona euro",
     "home.h1a": "Simulateur de prêt personnel",
     "home.h1b": "en ligne",
     "home.heroText":
-      "Obtenez votre prêt approuvé en seulement 30 minutes. Sécurisé, transparent et conçu pour la zone Euro : de 1 000 € à 75 000 €, à taux fixe, sans caution.",
+      "Simulez un prêt de 1 000 € à 75 000 € à taux fixe, sans caution. Réponse de principe sous 1 jour ouvré. L’offre définitive dépend de l’étude de votre dossier.",
     "home.ctaSim": "Lancer la simulation",
     "home.ctaApply": "Faire ma demande",
     "home.badge1": "Sécurité bancaire",
     "home.badge2": "Réglementé UE",
-    "home.badge3": "Livraison 30 min",
-    "home.socialProof": "42 800 dossiers financés en Europe",
+    "home.badge3": "Réponse 1 jour ouvré",
+    "home.socialProof": "Simulation gratuite, sans engagement",
     "home.floatLabel": "Accord de principe",
-    "home.floatNote": "Dossiers traités en direct",
+    "home.floatNote": "Étude par un conseiller",
     "home.simEyebrow": "Simulateur",
     "home.simTitle": "Calculez votre mensualité au centime près",
     "home.simText":
@@ -34,7 +34,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Moins de paperasse, plus de transparence, et une personne joignable au bout du fil quand il le faut.",
     "home.howEyebrow": "Comment ça marche",
-    "home.howTitle": "Quatre étapes, 30 minutes chrono",
+    "home.howTitle": "Quatre étapes, claires et sans engagement",
     "home.howText":
       "Aucun déplacement, aucun envoi postal. Vous commencez sur mobile et terminez par une signature électronique.",
     "home.howCta": "Voir toutes les étapes",
@@ -50,7 +50,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Avis clients",
     "home.revTitle": "Des projets concrets, des décisions sereines",
     "home.revNote1": "Note moyenne",
-    "home.revNote2": "sur 42 800 avis vérifiés.",
+    "home.revNote2": "sur des projets concrets.",
     "home.revCta": "Voir tous les avis",
     "home.faqEyebrow": "Questions fréquentes",
     "home.faqTitle": "On répond à vos doutes",
@@ -60,7 +60,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqMore": "Voir les 6 questions",
     "home.ctaTitle": "Prêt à financer votre projet ?",
     "home.ctaText":
-      "Complétez la demande en moins de 5 minutes et recevez une réponse de principe en 30 minutes.",
+      "Complétez la demande en quelques minutes. Réponse de principe sous 1 jour ouvré, pièces d’identité demandées ensuite.",
     "home.ctaButton": "Demander mon prêt",
     "home.ctaNote": "Sans frais · Sans engagement · Sans caution",
     "home.howMore": "Voir les 4 étapes détaillées",
@@ -69,7 +69,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Notre simulateur détaille le capital, les intérêts, les droits de timbre et les frais de dossier. Vous savez exactement ce que vous remboursez.",
     "home.revText": "Note moyenne",
-    "home.revText2": "sur 42 800 avis vérifiés.",
+    "home.revText2": "sur des projets concrets.",
     "home.revMore": "Voir tous les avis",
     "home.altHeroWoman": "Cliente consultant son prêt sur mobile",
     "home.altKitchen": "Cuisine rénovée grâce à un prêt travaux",
@@ -122,14 +122,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Comment ça marche · Prêt Nova",
     "how.metaDesc":
-      "Découvrez les 4 étapes pour obtenir un prêt Prêt Nova : simulation, demande, accord, signature. Réponse en 30 minutes.",
+      "Découvrez les 4 étapes : simulation, demande, étude, signature. Réponse sous 1 jour ouvré.",
     "how.ogDesc": "Simulation, demande, accord, signature. Obtenez votre prêt en 4 étapes simples.",
     "how.eyebrow": "Processus",
     "how.h1": "Comment ça marche",
     "how.heroText":
       "Un financement en 4 étapes, sans déplacement, sans papier. Du premier clic à la signature électronique.",
     "how.ctaTitle": "Prêt à passer à l'action ?",
-    "how.ctaText": "Complétez votre demande en 4 minutes et recevez une réponse sous 30 minutes.",
+    "how.ctaText": "Complétez votre demande en quelques minutes. Réponse sous 1 jour ouvré.",
     "how.ctaButton": "Demander mon prêt",
     "how.trustTitle": "Pourquoi choisir Prêt Nova ?",
     "how.trust1Title": "Taux fixe garanti",
@@ -142,18 +142,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Avis clients · Prêt Nova",
     "rev.metaDesc":
-      "Découvrez les avis de nos clients : Camille, Yanis, Sofia et des milliers d'autres nous font confiance. Note 4,8/5.",
-    "rev.ogDesc": "42 800 dossiers financés. Note 4,8/5. Découvrez les avis de nos clients.",
+      "Exemples de projets financés. Chaque dossier est étudié individuellement.",
+    "rev.ogDesc": "Exemples de projets. Simulation gratuite, sans engagement.",
     "rev.eyebrow": "Avis clients",
     "rev.h1": "Ils nous ont fait confiance",
-    "rev.heroText": "Des projets concrets, des décisions sereines. Plus de 42 800 dossiers financés en zone Euro.",
-    "rev.verified": "42 800 avis vérifiés",
+    "rev.heroText": "Des projets concrets, des décisions sereines. Exemples illustratifs, hors offre commerciale.",
+    "rev.verified": "Exemples de projets",
     "rev.stat1": "Dossiers financés",
     "rev.stat2": "Note moyenne",
     "rev.stat3": "Réponse moyenne",
     "rev.stat4": "Taux d'acceptation",
     "rev.ctaTitle": "Rejoignez nos clients satisfaits",
-    "rev.ctaText": "Simulation gratuite, réponse en 30 minutes, déblocage sous 24 h.",
+    "rev.ctaText": "Simulation gratuite, réponse sous 1 jour ouvré. Les fonds dépendent de l’acceptation du prêteur.",
     "rev.ctaButton": "Faire ma demande",
 
     /* FAQ */
@@ -173,17 +173,25 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.email": "Email :",
     "faq.contactButton": "Demander mon prêt",
     "faq.alt": "Service client Prêt Nova",
+    "cookie.text": "Nous utilisons uniquement des cookies nécessaires au fonctionnement du site, plus des cookies d’audience si vous acceptez.",
+    "cookie.more": "En savoir plus",
+    "cookie.refuse": "Refuser",
+    "cookie.accept": "Accepter",
+    "apply.docsNote": "Facultatif à cette étape. La pièce d’identité et les justificatifs seront demandés après l’accord de principe, via un canal sécurisé — pas par WhatsApp.",
+    "apply.confirmEmail": "Un e-mail de confirmation vous sera envoyé.",
+    "wa.hours": "Lun–sam, 9h–19h",
+    "rev.disclaimer": "Exemples de projets. Ils n’ont pas valeur d’offre ni de statistique d’avis.",
 
     /* data — features */
-    "f1.title": "Réponse en 30 minutes",
+    "f1.title": "Réponse sous 1 jour ouvré",
     "f1.text":
-      "Notre moteur de décision analyse votre dossier en temps réel. Accord de principe immédiat, déblocage sous 24 h.",
+      "Un conseiller étudie votre dossier pendant les heures d’ouverture. Accord de principe sous 1 jour ouvré ; le déblocage suit l’acceptation du prêteur.",
     "f2.title": "Sécurité bancaire",
     "f2.text":
-      "Chiffrement AES-256, authentification forte et hébergement européen. Vos données ne sont jamais revendues.",
+      "Données traitées dans l’UE, jamais revendues. Connexion sécurisée et conservation limitée au nécessaire.",
     "f3.title": "Réglementé dans l'UE",
     "f3.text":
-      "Intermédiaire en financement participatif enregistré, conforme à la directive européenne sur le crédit aux consommateurs.",
+      "Plateforme de simulation et d’intermédiation. Le crédit à la consommation est encadré par le droit de l’UE (dont la directive 2023/2225) et, en Espagne, par la Ley 16/2011.",
     "f4.title": "Taux fixe garanti",
     "f4.text": "Le TANN et la mensualité ne bougent pas pendant toute la durée du prêt. Aucun frais caché, aucune surprise.",
     "f5.title": "Sans caution ni garant",
@@ -199,31 +207,31 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.text":
       "Un formulaire guidé en 4 étapes, entièrement en ligne, avec sauvegarde automatique de votre progression.",
     "s3.title": "Recevez l'accord",
-    "s3.text": "Analyse automatisée puis validation par un conseiller. Réponse de principe en 30 minutes ouvrées.",
+    "s3.text": "Un conseiller étudie votre dossier. Réponse de principe sous 1 jour ouvré.",
     "s4.title": "Signez et recevez les fonds",
-    "s4.text": "Signature électronique certifiée eIDAS, puis virement SEPA sur votre compte sous 24 à 48 heures.",
+    "s4.text": "Signature à distance lorsque le prêteur la propose, puis virement SEPA selon les délais de l’établissement.",
 
     /* data — stats */
     stat1: "Montant maximum finançable",
-    stat2: "Délai moyen de réponse",
-    stat3: "Dossiers financés en zone Euro",
-    stat4: "Taux d'acceptation",
+    stat2: "Montant minimum",
+    stat3: "Délai de rétractation",
+    stat4: "Durée minimale",
 
     /* data — testimonials */
     "t1.quote":
       "J'ai simulé mon prêt un dimanche soir et signé le mardi. La mensualité annoncée par le simulateur était exactement celle du contrat.",
-    "t1.city": "Lyon · Prêt travaux 18 000 €",
+    "t1.city": "Zaragoza · Prêt travaux",
     "t2.quote":
       "Le détail du coût total, timbres compris, m'a permis de comparer sérieusement avec ma banque. Personne d'autre ne me l'avait montré aussi clairement.",
-    "t2.city": "Bruxelles · Regroupement 27 500 €",
+    "t2.city": "Valencia · Regroupement",
     "t3.quote":
       "En tant qu'indépendante, j'avais peur du parcours. Une conseillère m'a rappelée en vingt minutes et le dossier était bouclé le lendemain.",
-    "t3.city": "Milan · Prêt professionnel 40 000 €",
+    "t3.city": "Madrid · Prêt professionnel",
 
     /* data — faqs */
-    q1: "Comment obtenir une réponse en 30 minutes ?",
+    q1: "Quel est le délai de réponse ?",
     a1:
-      "Notre moteur d'analyse vérifie automatiquement les informations transmises et interroge nos partenaires bancaires. Pendant les heures ouvrées, un conseiller valide ensuite le dossier, ce qui donne un accord de principe en une trentaine de minutes.",
+      "Pendant les heures d’ouverture (lun–sam, 9h–19h), un conseiller étudie votre demande. Nous visons une réponse de principe sous 1 jour ouvré. Ce délai n’est pas une garantie d’acceptation.",
     q2: "Le taux affiché dans le simulateur est-il définitif ?",
     a2:
       "Le TANN et la mensualité affichés correspondent au barème promotionnel en vigueur pour le profil sélectionné. Ils sont confirmés après étude du dossier, puis restent fixes pendant toute la durée du prêt.",
@@ -232,7 +240,7 @@ const content: Record<Lang, Record<string, string>> = {
       "Le montant total imputé au consommateur additionne le capital emprunté, les intérêts, les droits de timbre sur les intérêts et à l'ouverture, ainsi que les frais de dossier. C'est la somme réellement remboursée au terme du contrat.",
     q4: "Quels justificatifs dois-je fournir ?",
     a4:
-      "Une pièce d'identité en cours de validité, un justificatif de revenus récent et un RIB au format IBAN. Les indépendants ajoutent leur dernier avis d'imposition ou bilan.",
+      "Après l’accord de principe : pièce d’identité, justificatif de revenus et IBAN. Ne les envoyez pas par WhatsApp. Les indépendants joignent leur dernier avis d’imposition ou bilan.",
     q5: "Puis-je rembourser par anticipation ?",
     a5:
       "Oui, à tout moment, en totalité ou partiellement. L'indemnité éventuelle est plafonnée par la réglementation européenne et vous est communiquée avant la signature.",
@@ -292,15 +300,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Demande envoyée",
     "apply.sentTitleName": "Demande envoyée, {0} !",
     "apply.sentText":
-      "Votre demande de {0} sur {1} mois est en cours d'analyse. Vous recevrez une réponse de principe à {2} sous 30 minutes ouvrées.",
+      "Votre demande de {0} sur {1} mois est en cours d'analyse. Vous recevrez une confirmation à {2} et une réponse de principe sous 1 jour ouvré. Les pièces d'identité seront demandées ensuite, via un canal sécurisé.",
     "apply.refLabel": "Référence dossier",
     "apply.monthlyStudied": "Mensualité étudiée :",
     "apply.sendAdvisor": "Envoyer à mon conseiller",
-    "apply.sendAdvisorText": "Transmettez votre dossier par WhatsApp ou Gmail avec vos pièces jointes.",
+    "apply.sendAdvisorText": "Contactez un conseiller par WhatsApp (sans envoyer de pièce d’identité) ou par e-mail.",
     "apply.secureTitle": "Connexion chiffrée",
-    "apply.secure1": "Données chiffrées AES-256",
+    "apply.secure1": "Données traitées dans l’UE",
     "apply.secure2": "Partenaires agréés UE",
-    "apply.secure3": "Réponse en 30 minutes",
+    "apply.secure3": "Réponse sous 1 jour ouvré",
     "apply.secure4": "Sans engagement",
     "apply.promoBanner": "Tarif promo jusqu'au 12/05/2026",
     "apply.yourSim": "Votre simulation",
@@ -319,7 +327,7 @@ const content: Record<Lang, Record<string, string>> = {
 
     /* Footer */
     "footer.tagline":
-      "Plateforme européenne de simulation et d'intermédiation en crédit à la consommation. Nous comparons les barèmes de nos partenaires agréés pour vous proposer une offre claire, à taux fixe, adaptée à votre budget.",
+      "Plateforme de simulation et d’intermédiation en crédit à la consommation, basée à Zaragoza (Espagne). Simulation indicative à taux fixe ; l’offre définitive dépend de l’étude et de l’acceptation.",
     "footer.hours": "Lun-Sam, 9h-19h",
     "footer.productsTitle": "Produits",
     "footer.linkSimulator": "Simulateur de prêt",
@@ -342,22 +350,22 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Simulador de préstamo personal en línea",
     "home.metaDesc":
-      "Simulador de préstamo personal en línea: de 1 000 € a 75 000 € a tipo fijo. Respuesta en 30 minutos, seguro, transparente y pensado para la zona euro.",
+      "Simulador de préstamo personal en línea: de 1 000 € a 75 000 € a tipo fijo. Respuesta en 1 día hábil. Simulación orientativa, sin compromiso, pensada para España y la zona euro.",
     "home.ogDesc":
-      "Simula y obtén tu préstamo personal en línea. De 1 000 € a 75 000 €, respuesta en 30 minutos, sin compromiso.",
-    "home.eyebrow": "Crédito responsable en la zona euro",
+      "Simula tu préstamo personal en línea. De 1 000 € a 75 000 €, respuesta en 1 día hábil, sin compromiso.",
+    "home.eyebrow": "Crédito responsable · España y zona euro",
     "home.h1a": "Simulador de préstamo personal",
     "home.h1b": "en línea",
     "home.heroText":
-      "Consigue tu préstamo aprobado en solo 30 minutos. Seguro, transparente y pensado para la zona euro: de 1 000 € a 75 000 €, a tipo fijo, sin aval.",
+      "Simula un préstamo de 1 000 € a 75 000 € a tipo fijo, sin aval. Respuesta de principio en 1 día hábil. La oferta definitiva depende del estudio de tu expediente.",
     "home.ctaSim": "Iniciar la simulación",
     "home.ctaApply": "Hacer mi solicitud",
     "home.badge1": "Seguridad bancaria",
     "home.badge2": "Regulado en la UE",
-    "home.badge3": "Entrega en 30 min",
-    "home.socialProof": "42 800 expedientes financiados en Europa",
+    "home.badge3": "Respuesta en 1 día hábil",
+    "home.socialProof": "Simulación gratuita, sin compromiso",
     "home.floatLabel": "Acuerdo de principio",
-    "home.floatNote": "Expedientes tramitados en directo",
+    "home.floatNote": "Estudio por un asesor",
     "home.simEyebrow": "Simulador",
     "home.simTitle": "Calcula tu mensualidad al céntimo",
     "home.simText":
@@ -370,7 +378,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Menos papeleo, más transparencia y una persona localizable cuando la necesites.",
     "home.howEyebrow": "Cómo funciona",
-    "home.howTitle": "Cuatro pasos, 30 minutos al contrarreloj",
+    "home.howTitle": "Cuatro pasos, claros y sin compromiso",
     "home.howText":
       "Sin desplazamientos, sin envíos postales. Empiezas en el móvil y terminas con una firma electrónica.",
     "home.howCta": "Ver todos los pasos",
@@ -386,7 +394,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Opiniones de clientes",
     "home.revTitle": "Proyectos concretos, decisiones serenas",
     "home.revNote1": "Nota media",
-    "home.revNote2": "sobre 42 800 opiniones verificadas.",
+    "home.revNote2": "sobre proyectos concretos.",
     "home.revCta": "Ver todas las opiniones",
     "home.faqEyebrow": "Preguntas frecuentes",
     "home.faqTitle": "Respondemos a tus dudas",
@@ -396,7 +404,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqMore": "Ver las 6 preguntas",
     "home.ctaTitle": "¿Listo para financiar tu proyecto?",
     "home.ctaText":
-      "Completa la solicitud en menos de 5 minutos y recibe una respuesta de principio en 30 minutos.",
+      "Completa la solicitud en unos minutos. Respuesta de principio en 1 día hábil; el DNI se pide después.",
     "home.ctaButton": "Solicitar mi préstamo",
     "home.ctaNote": "Sin comisiones · Sin compromiso · Sin aval",
     "home.howMore": "Ver los 4 pasos en detalle",
@@ -405,7 +413,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Nuestro simulador desglosa el capital, los intereses, los impuestos de timbre y las comisiones de apertura. Sabes exactamente qué estás pagando.",
     "home.revText": "Nota media",
-    "home.revText2": "sobre 42 800 reseñas verificadas.",
+    "home.revText2": "sobre proyectos concretos.",
     "home.revMore": "Ver todas las opiniones",
     "home.altHeroWoman": "Cliente consultando su préstamo en el móvil",
     "home.altKitchen": "Cocina reformada gracias a un préstamo de obras",
@@ -458,14 +466,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Cómo funciona · Prêt Nova",
     "how.metaDesc":
-      "Descubre los 4 pasos para obtener un préstamo Prêt Nova: simulación, solicitud, acuerdo y firma. Respuesta en 30 minutos.",
+      "Descubre los 4 pasos: simulación, solicitud, estudio y firma. Respuesta en 1 día hábil.",
     "how.ogDesc": "Simulación, solicitud, acuerdo, firma. Obtén tu préstamo en 4 pasos sencillos.",
     "how.eyebrow": "Proceso",
     "how.h1": "Cómo funciona",
     "how.heroText":
       "Una financiación en 4 pasos, sin desplazamientos, sin papel. Del primer clic a la firma electrónica.",
     "how.ctaTitle": "¿Listo para pasar a la acción?",
-    "how.ctaText": "Completa tu solicitud en 4 minutos y recibe una respuesta en menos de 30 minutos.",
+    "how.ctaText": "Completa tu solicitud en unos minutos. Respuesta en 1 día hábil.",
     "how.ctaButton": "Solicitar mi préstamo",
     "how.trustTitle": "¿Por qué elegir Prêt Nova?",
     "how.trust1Title": "Tipo fijo garantizado",
@@ -478,18 +486,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Opiniones de clientes · Prêt Nova",
     "rev.metaDesc":
-      "Descubre las opiniones de nuestros clientes: Camille, Yanis, Sofia y miles de personas confían en nosotros. Nota 4,8/5.",
-    "rev.ogDesc": "42 800 expedientes financiados. Nota 4,8/5. Descubre las opiniones de nuestros clientes.",
+      "Ejemplos de proyectos. Cada expediente se estudia de forma individual.",
+    "rev.ogDesc": "Ejemplos de proyectos. Simulación gratuita, sin compromiso.",
     "rev.eyebrow": "Opiniones de clientes",
     "rev.h1": "Han confiado en nosotros",
-    "rev.heroText": "Proyectos concretos, decisiones serenas. Más de 42 800 expedientes financiados en la zona euro.",
-    "rev.verified": "42 800 opiniones verificadas",
+    "rev.heroText": "Proyectos concretos, decisiones serenas. Ejemplos ilustrativos, sin valor de oferta.",
+    "rev.verified": "Ejemplos de proyectos",
     "rev.stat1": "Expedientes financiados",
     "rev.stat2": "Nota media",
     "rev.stat3": "Respuesta media",
     "rev.stat4": "Tasa de aceptación",
     "rev.ctaTitle": "Únete a nuestros clientes satisfechos",
-    "rev.ctaText": "Simulación gratuita, respuesta en 30 minutos, desembolso en 24 h.",
+    "rev.ctaText": "Simulación gratuita, respuesta en 1 día hábil. Los fondos dependen de la aceptación del prestamista.",
     "rev.ctaButton": "Hacer mi solicitud",
 
     /* FAQ */
@@ -512,15 +520,15 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Servicio de atención al cliente de Prêt Nova",
 
     /* data — features */
-    "f1.title": "Respuesta en 30 minutos",
+    "f1.title": "Respuesta en 1 día hábil",
     "f1.text":
-      "Nuestro motor de decisión analiza tu expediente en tiempo real. Acuerdo de principio inmediato, desembolso en 24 h.",
+      "Un asesor estudia tu expediente en horario de atención. Acuerdo de principio en 1 día hábil; el desembolso sigue a la aceptación del prestamista.",
     "f2.title": "Seguridad bancaria",
     "f2.text":
-      "Cifrado AES-256, autenticación reforzada y alojamiento europeo. Tus datos nunca se venden.",
+      "Datos tratados en la UE, nunca revendidos. Conexión segura y conservación limitada a lo necesario.",
     "f3.title": "Regulado en la UE",
     "f3.text":
-      "Intermediario de financiación registrado, conforme a la directiva europea sobre el crédito al consumo.",
+      "Plataforma de simulación e intermediación. El crédito al consumo está regulado en la UE y, en España, por la Ley 16/2011.",
     "f4.title": "Tipo fijo garantizado",
     "f4.text": "El TANN y la mensualidad no cambian durante toda la vida del préstamo. Sin gastos ocultos, sin sorpresas.",
     "f5.title": "Sin aval ni fiador",
@@ -534,31 +542,31 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.title": "Completa la solicitud",
     "s2.text": "Un formulario guiado en 4 pasos, totalmente en línea, con guardado automático de tu progreso.",
     "s3.title": "Recibe el acuerdo",
-    "s3.text": "Análisis automatizado y validación por un asesor. Respuesta de principio en 30 minutos laborables.",
+    "s3.text": "Un asesor estudia tu expediente. Respuesta de principio en 1 día hábil.",
     "s4.title": "Firma y recibe los fondos",
-    "s4.text": "Firma electrónica certificada eIDAS y transferencia SEPA a tu cuenta en 24 a 48 horas.",
+    "s4.text": "Firma a distancia cuando el prestamista la ofrezca, luego transferencia SEPA según sus plazos.",
 
     /* data — stats */
     stat1: "Importe máximo financiable",
-    stat2: "Plazo medio de respuesta",
-    stat3: "Expedientes financiados en la zona euro",
-    stat4: "Tasa de aceptación",
+    stat2: "Importe mínimo",
+    stat3: "Plazo de desistimiento",
+    stat4: "Plazo mínimo",
 
     /* data — testimonials */
     "t1.quote":
       "Simulé mi préstamo un domingo por la noche y firmé el martes. La mensualidad que anunciaba el simulador era exactamente la del contrato.",
-    "t1.city": "Lyon · Préstamo de obras 18 000 €",
+    "t1.city": "Zaragoza · Préstamo de obras",
     "t2.quote":
       "El detalle del coste total, timbres incluidos, me permitió comparar seriamente con mi banco. Nadie más me lo había mostrado con tanta claridad.",
-    "t2.city": "Bruselas · Consolidación 27 500 €",
+    "t2.city": "Valencia · Consolidación",
     "t3.quote":
       "Como autónoma, me daba miedo el proceso. Una asesora me llamó en veinte minutos y el expediente quedó cerrado al día siguiente.",
-    "t3.city": "Milán · Préstamo profesional 40 000 €",
+    "t3.city": "Madrid · Préstamo profesional",
 
     /* data — faqs */
-    q1: "¿Cómo obtengo una respuesta en 30 minutos?",
+    q1: "¿Cuál es el plazo de respuesta?",
     a1:
-      "Nuestro motor de análisis verifica automáticamente los datos enviados y consulta a nuestros socios bancarios. En horario laboral, un asesor valida después el expediente, lo que permite un acuerdo de principio en unos treinta minutos.",
+      "En horario de atención (lun–sáb, 9:00–19:00), un asesor estudia tu solicitud. Pretendemos una respuesta de principio en 1 día hábil. Ese plazo no garantiza la aceptación.",
     q2: "¿El tipo que muestra el simulador es definitivo?",
     a2:
       "El TANN y la mensualidad mostrados corresponden a la tarifa promocional vigente para el perfil seleccionado. Se confirman tras el estudio del expediente y permanecen fijos durante toda la vida del préstamo.",
@@ -567,7 +575,7 @@ const content: Record<Lang, Record<string, string>> = {
       "El importe total a cargo del consumidor suma el capital prestado, los intereses, los impuestos de timbre sobre intereses y de apertura, y los gastos de tramitación. Es la cantidad realmente reembolsada al final del contrato.",
     q4: "¿Qué justificantes debo aportar?",
     a4:
-      "Un documento de identidad en vigor, un justificante de ingresos reciente y un IBAN. Los autónomos añaden su última declaración de la renta o balance.",
+      "Tras el acuerdo de principio: DNI/NIE, justificante de ingresos e IBAN. No los envíes por WhatsApp. Los autónomos añaden su última declaración o balance.",
     q5: "¿Puedo amortizar anticipadamente?",
     a5:
       "Sí, en cualquier momento, total o parcialmente. La posible indemnización está limitada por la normativa europea y se te comunica antes de la firma.",
@@ -627,15 +635,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Solicitud enviada",
     "apply.sentTitleName": "¡Solicitud enviada, {0}!",
     "apply.sentText":
-      "Su solicitud de {0} a {1} meses está en análisis. Recibirá una respuesta de principio en {2} en menos de 30 minutos laborables.",
+      "Su solicitud de {0} a {1} meses está en análisis. Recibirá una confirmación en {2} y una respuesta de principio en 1 día hábil. El DNI se pedirá después, por un canal seguro.",
     "apply.refLabel": "Referencia del expediente",
     "apply.monthlyStudied": "Mensualidad estudiada:",
     "apply.sendAdvisor": "Enviar a mi asesor",
-    "apply.sendAdvisorText": "Transmita su expediente por WhatsApp o Gmail con sus archivos adjuntos.",
+    "apply.sendAdvisorText": "Contacte a un asesor por WhatsApp (sin enviar el DNI) o por correo electrónico.",
     "apply.secureTitle": "Conexión cifrada",
-    "apply.secure1": "Datos cifrados AES-256",
+    "apply.secure1": "Datos tratados en la UE",
     "apply.secure2": "Socios homologados de la UE",
-    "apply.secure3": "Respuesta en 30 minutos",
+    "apply.secure3": "Respuesta en 1 día hábil",
     "apply.secure4": "Sin compromiso",
     "apply.promoBanner": "Tarifa promocional hasta el 12/05/2026",
     "apply.yourSim": "Su simulación",
@@ -654,7 +662,7 @@ const content: Record<Lang, Record<string, string>> = {
 
     /* Footer */
     "footer.tagline":
-      "Plataforma europea de simulación e intermediación en crédito al consumo. Comparamos los baremos de nuestros socios homologados para ofrecerle una oferta clara, a tipo fijo y adaptada a su presupuesto.",
+      "Plataforma de simulación e intermediación en crédito al consumo, con atención desde Zaragoza (España). Simulación orientativa a tipo fijo; la oferta definitiva depende del estudio y la aceptación.",
     "footer.hours": "Lun-Sáb, 9h-19h",
     "footer.productsTitle": "Productos",
     "footer.linkSimulator": "Simulador de préstamo",
@@ -677,20 +685,20 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Online simulátor osobnej pôžičky",
     "home.metaDesc":
-      "Online simulátor osobnej pôžičky: od 1 000 € do 75 000 € s pevnou úrokovou sadzbou. Odpoveď do 30 minút, bezpečné, transparentné a určené pre eurozónu.",
+      "Online simulátor osobnej pôžičky: od 1 000 € do 75 000 € s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
     "home.ogDesc":
-      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 € do 75 000 €, odpoveď do 30 minút, bez záväzkov.",
+      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 € do 75 000 €, odpoveď do 1 pracovného dňa, bez záväzkov.",
     "home.eyebrow": "Zodpovedný úver v eurozóne",
     "home.h1a": "Simulátor osobnej pôžičky",
     "home.h1b": "online",
     "home.heroText":
-      "Získajte schválenú pôžičku už za 30 minút. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 € do 75 000 €, s pevnou sadzbou, bez ručiteľa.",
+      "Získajte schválenú pôžičku už do 1 pracovného dňa. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 € do 75 000 €, s pevnou sadzbou, bez ručiteľa.",
     "home.ctaSim": "Spustiť simuláciu",
     "home.ctaApply": "Podajte žiadosť",
     "home.badge1": "Banková bezpečnosť",
     "home.badge2": "Regulované v EÚ",
-    "home.badge3": "Doručenie do 30 min",
-    "home.socialProof": "42 800 financovaných žiadostí v Európe",
+    "home.badge3": "Odpoveď 1 deň",
+    "home.socialProof": "— financovaných žiadostí v Európe",
     "home.floatLabel": "Záväzný predbežný súhlas",
     "home.floatNote": "Žiadosti vybavujeme online",
     "home.simEyebrow": "Simulátor",
@@ -705,7 +713,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Menej papierovania, viac transparentnosti a človek, ktorý je na druhej strane linky, keď ho potrebujete.",
     "home.howEyebrow": "Ako to funguje",
-    "home.howTitle": "Štyri kroky za 30 minút",
+    "home.howTitle": "Štyri kroky do 1 pracovného dňa",
     "home.howText":
       "Žiadne presuny, žiadna pošta. Začnete na mobile a skončíte elektronickým podpisom.",
     "home.howCta": "Zobraziť všetky kroky",
@@ -721,7 +729,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Recenzie zákazníkov",
     "home.revTitle": "Konkrétne projekty, pokojné rozhodnutia",
     "home.revNote1": "Priemerné hodnotenie",
-    "home.revNote2": "z 42 800 overených recenzií.",
+    "home.revNote2": "z — overených recenzií.",
     "home.revCta": "Zobraziť všetky recenzie",
     "home.faqEyebrow": "Časté otázky",
     "home.faqTitle": "Odpovedáme na vaše otázky",
@@ -730,7 +738,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqCta": "Všetko o tom",
     "home.faqMore": "Zobraziť 6 otázok",
     "home.ctaTitle": "Ste pripravení financovať svoj projekt?",
-    "home.ctaText": "Vyplňte žiadosť za menej ako 5 minút a dostanete predbežnú odpoveď do 30 minút.",
+    "home.ctaText": "Vyplňte žiadosť za menej ako 5 minút a dostanete predbežnú odpoveď do 1 pracovného dňa.",
     "home.ctaButton": "Požiadať o pôžičku",
     "home.ctaNote": "Bez poplatkov · Bez záväzkov · Bez ručiteľa",
     "home.howMore": "Pozrite si všetky 4 kroky",
@@ -739,7 +747,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Náš simulátor rozpisuje istinu, úroky, kolky a poplatky za spracovanie. Presne viete, čo splácate.",
     "home.revText": "Priemerné hodnotenie",
-    "home.revText2": "z 42 800 overených recenzií.",
+    "home.revText2": "z — overených recenzií.",
     "home.revMore": "Zobraziť všetky recenzie",
     "home.altHeroWoman": "Klientka si prezerá svoju pôžičku v mobile",
     "home.altKitchen": "Rekonštruovaná kuchyňa vďaka pôžičke na práce",
@@ -792,14 +800,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Ako to funguje · Prêt Nova",
     "how.metaDesc":
-      "Zistite, ako v 4 krokoch získate pôžičku Prêt Nova: simulácia, žiadosť, súhlas, podpis. Odpoveď do 30 minút.",
+      "Zistite, ako v 4 krokoch získate pôžičku Prêt Nova: simulácia, žiadosť, súhlas, podpis. Odpoveď do 1 pracovného dňa.",
     "how.ogDesc": "Simulácia, žiadosť, súhlas, podpis. Získajte pôžičku v 4 jednoduchých krokoch.",
     "how.eyebrow": "Proces",
     "how.h1": "Ako to funguje",
     "how.heroText":
       "Financovanie v 4 krokoch, bez cestovania, bez papierov. Od prvého kliku po elektronický podpis.",
     "how.ctaTitle": "Ste pripravení konať?",
-    "how.ctaText": "Vyplňte žiadosť za 4 minúty a odpoveď dostanete do 30 minút.",
+    "how.ctaText": "Vyplňte žiadosť za 4 minúty a odpoveď dostanete do 1 pracovného dňa.",
     "how.ctaButton": "Požiadať o pôžičku",
     "how.trustTitle": "Prečo si vybrať Prêt Nova?",
     "how.trust1Title": "Garantovaná pevná sadzba",
@@ -812,18 +820,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Recenzie zákazníkov · Prêt Nova",
     "rev.metaDesc":
-      "Prečítajte si recenzie našich klientov: Camille, Yanis, Sofia a tisíce ďalších nám dôverujú. Hodnotenie 4,8/5.",
-    "rev.ogDesc": "42 800 financovaných žiadostí. Hodnotenie 4,8/5. Prečítajte si recenzie našich klientov.",
+      "Prečítajte si recenzie našich klientov: Camille, Yanis, Sofia a tisíce ďalších nám dôverujú. Príklady projektov.",
+    "rev.ogDesc": "— financovaných žiadostí. Príklady projektov. Prečítajte si recenzie našich klientov.",
     "rev.eyebrow": "Recenzie zákazníkov",
     "rev.h1": "Dôverovali nám",
-    "rev.heroText": "Konkrétne projekty, pokojné rozhodnutia. Viac ako 42 800 financovaných žiadostí v eurozóne.",
-    "rev.verified": "42 800 overených recenzií",
+    "rev.heroText": "Konkrétne projekty, pokojné rozhodnutia. Viac ako — financovaných žiadostí v eurozóne.",
+    "rev.verified": "— overených recenzií",
     "rev.stat1": "Financované žiadosti",
     "rev.stat2": "Priemerné hodnotenie",
     "rev.stat3": "Priemerná odpoveď",
     "rev.stat4": "Miera schválenia",
     "rev.ctaTitle": "Pridajte sa k spokojným klientom",
-    "rev.ctaText": "Simulácia zadarmo, odpoveď do 30 minút, výplata do 24 h.",
+    "rev.ctaText": "Simulácia zadarmo, odpoveď do 1 pracovného dňa, výplata do 24 h.",
     "rev.ctaButton": "Podajte žiadosť",
 
     /* FAQ */
@@ -845,7 +853,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Zákaznícky servis Prêt Nova",
 
     /* data — features */
-    "f1.title": "Odpoveď do 30 minút",
+    "f1.title": "Odpoveď do 1 pracovného dňa",
     "f1.text":
       "Náš rozhodovací motor analyzuje vašu žiadosť v reálnom čase. Okamžitý predbežný súhlas, výplata do 24 h.",
     "f2.title": "Banková bezpečnosť",
@@ -865,9 +873,9 @@ const content: Record<Lang, Record<string, string>> = {
     "s1.title": "Simulujte za 30 sekúnd",
     "s1.text": "Vyberte sumu, dobu a profil. Splátka a celkové náklady sa zobrazia okamžite.",
     "s2.title": "Vyplňte žiadosť",
-    "s2.text": "Sprievodný formulár v 4 krokoch, kompletne online, s automatickým ukladaním postupu.",
+    "s2.text": "Sprievodný formulár v 4 krokoch, kompletne online.",
     "s3.title": "Získajte súhlas",
-    "s3.text": "Automatizovaná analýza a validácia poradcom. Predbežná odpoveď do 30 pracovných minút.",
+    "s3.text": "Automatizovaná analýza a validácia poradcom. Predbežná odpoveď do 1 pracovného dňa.",
     "s4.title": "Podpíšte a získajte peniaze",
     "s4.text": "Certifikovaný elektronický podpis eIDAS a prevod SEPA na váš účet do 24 až 48 hodín.",
 
@@ -889,7 +897,7 @@ const content: Record<Lang, Record<string, string>> = {
     "t3.city": "Miláno · Profesionálna pôžička 40 000 €",
 
     /* data — faqs */
-    q1: "Ako získam odpoveď do 30 minút?",
+    q1: "Ako získam odpoveď do 1 pracovného dňa?",
     a1:
       "Náš analytický motor automaticky overuje odoslané informácie a kontaktuje našich bankových partnerov. V pracovnom čase žiadosť následne validuje poradca, čo umožňuje predbežný súhlas približne do tridsiatich minút.",
     q2: "Je sadzba v simulátore konečná?",
@@ -960,15 +968,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Žiadosť odoslaná",
     "apply.sentTitleName": "Žiadosť odoslaná, {0}!",
     "apply.sentText":
-      "Vaša žiadosť o {0} na {1} mesiacov sa analyzuje. Predbežnú odpoveď dostanete na {2} do 30 pracovných minút.",
+      "Vaša žiadosť o {0} na {1} mesiacov sa analyzuje. Predbežnú odpoveď dostanete na {2} do 1 pracovného dňa.",
     "apply.refLabel": "Referencia žiadosti",
     "apply.monthlyStudied": "Posudzovaná splátka:",
     "apply.sendAdvisor": "Poslať svojmu poradcovi",
-    "apply.sendAdvisorText": "Odovzdajte svoju žiadosť cez WhatsApp alebo Gmail spolu s prílohami.",
+    "apply.sendAdvisorText": "Odovzdajte svoju žiadosť cez WhatsApp alebo Gmail spolu — doklady totožnosti neposielajte cez chat.",
     "apply.secureTitle": "Šifrované pripojenie",
-    "apply.secure1": "Dáta šifrované AES-256",
+    "apply.secure1": "Údaje spracúvané v EÚ",
     "apply.secure2": "Schválení partneri EÚ",
-    "apply.secure3": "Odpoveď do 30 minút",
+    "apply.secure3": "Odpoveď do 1 pracovného dňa",
     "apply.secure4": "Bez záväzkov",
     "apply.promoBanner": "Promo sadzba do 12/05/2026",
     "apply.yourSim": "Vaša simulácia",
@@ -1010,9 +1018,9 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Online-Rechner für Privatdarlehen",
     "home.metaDesc":
-      "Online-Rechner für Privatdarlehen: von 1.000 € bis 75.000 € zum Festzins. Antwort in 30 Minuten, sicher, transparent und für die Eurozone konzipiert.",
+      "Online-Rechner für Privatdarlehen: von 1.000 € bis 75.000 € zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
     "home.ogDesc":
-      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 € bis 75.000 €, Antwort in 30 Minuten, ohne Verpflichtung.",
+      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 € bis 75.000 €, Antwort innerhalb von 1 Werktag, ohne Verpflichtung.",
     "home.eyebrow": "Verantwortungsvolle Kredite in der Eurozone",
     "home.h1a": "Online-Rechner für Privatdarlehen",
     "home.h1b": "online",
@@ -1022,8 +1030,8 @@ const content: Record<Lang, Record<string, string>> = {
     "home.ctaApply": "Antrag stellen",
     "home.badge1": "Bankensicherheit",
     "home.badge2": "In der EU reguliert",
-    "home.badge3": "Auszahlung in 30 Min.",
-    "home.socialProof": "42.800 finanzierte Anträge in Europa",
+    "home.badge3": "Antwort in 1 Werktag",
+    "home.socialProof": "— finanzierte Anträge in Europa",
     "home.floatLabel": "Grundsatz-Zusage",
     "home.floatNote": "Anträge werden direkt bearbeitet",
     "home.simEyebrow": "Rechner",
@@ -1038,7 +1046,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Weniger Papierkram, mehr Transparenz und eine Person, die erreichbar ist, wenn es darauf ankommt.",
     "home.howEyebrow": "So funktioniert's",
-    "home.howTitle": "Vier Schritte, 30 Minuten im Minutentakt",
+    "home.howTitle": "Vier Schritte, vier klare Schritte",
     "home.howText":
       "Keine Anfahrten, keine Postsendungen. Sie beginnen am Handy und enden mit einer elektronischen Signatur.",
     "home.howCta": "Alle Schritte ansehen",
@@ -1054,7 +1062,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Kundenbewertungen",
     "home.revTitle": "Konkrete Projekte, gelassene Entscheidungen",
     "home.revNote1": "Durchschnittsnote",
-    "home.revNote2": "aus 42.800 verifizierten Bewertungen.",
+    "home.revNote2": "aus — verifizierten Bewertungen.",
     "home.revCta": "Alle Bewertungen ansehen",
     "home.faqEyebrow": "Häufige Fragen",
     "home.faqTitle": "Wir beantworten Ihre Fragen",
@@ -1063,7 +1071,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqCta": "Alles wissen",
     "home.faqMore": "Alle 6 Fragen ansehen",
     "home.ctaTitle": "Bereit, Ihr Projekt zu finanzieren?",
-    "home.ctaText": "Stellen Sie den Antrag in weniger als 5 Minuten und erhalten Sie eine Grundsatz-Zusage in 30 Minuten.",
+    "home.ctaText": "Stellen Sie den Antrag in weniger als 5 Minuten und erhalten Sie eine Grundsatz-Zusage innerhalb von 1 Werktag.",
     "home.ctaButton": "Kredit beantragen",
     "home.ctaNote": "Ohne Gebühren · Ohne Verpflichtung · Ohne Bürge",
     "home.howMore": "Alle 4 Schritte im Detail",
@@ -1072,7 +1080,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Unser Rechner weist Kapital, Zinsen, Stempelsteuern und Bearbeitungsgebühren aus. Sie wissen genau, was Sie zurückzahlen.",
     "home.revText": "Durchschnittsbewertung",
-    "home.revText2": "aus 42 800 verifizierten Bewertungen.",
+    "home.revText2": "aus — verifizierten Bewertungen.",
     "home.revMore": "Alle Bewertungen ansehen",
     "home.altHeroWoman": "Kundin prüft ihren Kredit am Handy",
     "home.altKitchen": "Renovierte Küche dank Renovierungskredit",
@@ -1125,7 +1133,7 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "So funktioniert's · Prêt Nova",
     "how.metaDesc":
-      "Erfahren Sie, wie Sie in 4 Schritten einen Prêt-Nova-Kredit erhalten: Simulation, Antrag, Zusage, Unterschrift. Antwort in 30 Minuten.",
+      "Erfahren Sie, wie Sie in 4 Schritten einen Prêt-Nova-Kredit erhalten: Simulation, Antrag, Zusage, Unterschrift. Antwort innerhalb von 1 Werktag.",
     "how.ogDesc": "Simulation, Antrag, Zusage, Unterschrift. Holen Sie Ihren Kredit in 4 einfachen Schritten.",
     "how.eyebrow": "Ablauf",
     "how.h1": "So funktioniert's",
@@ -1145,18 +1153,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Kundenbewertungen · Prêt Nova",
     "rev.metaDesc":
-      "Lesen Sie die Bewertungen unserer Kunden: Camille, Yanis, Sofia und Tausende andere vertrauen uns. Note 4,8/5.",
-    "rev.ogDesc": "42.800 finanzierte Anträge. Note 4,8/5. Lesen Sie die Bewertungen unserer Kunden.",
+      "Lesen Sie die Bewertungen unserer Kunden: Camille, Yanis, Sofia und Tausende andere vertrauen uns. Projektbeispiele.",
+    "rev.ogDesc": "— finanzierte Anträge. Projektbeispiele. Lesen Sie die Bewertungen unserer Kunden.",
     "rev.eyebrow": "Kundenbewertungen",
     "rev.h1": "Sie haben uns vertraut",
-    "rev.heroText": "Konkrete Projekte, gelassene Entscheidungen. Über 42.800 finanzierte Anträge in der Eurozone.",
-    "rev.verified": "42.800 verifizierte Bewertungen",
+    "rev.heroText": "Konkrete Projekte, gelassene Entscheidungen. Über — finanzierte Anträge in der Eurozone.",
+    "rev.verified": "— verifizierte Bewertungen",
     "rev.stat1": "Finanzierte Anträge",
     "rev.stat2": "Durchschnittsnote",
     "rev.stat3": "Durchschnittliche Antwort",
     "rev.stat4": "Annahmequote",
     "rev.ctaTitle": "Schließen Sie sich unseren zufriedenen Kunden an",
-    "rev.ctaText": "Kostenlose Simulation, Antwort in 30 Minuten, Auszahlung innerhalb von 24 h.",
+    "rev.ctaText": "Kostenlose Simulation, Antwort innerhalb von 1 Werktag, Auszahlung innerhalb von 24 h.",
     "rev.ctaButton": "Antrag stellen",
 
     /* FAQ */
@@ -1178,7 +1186,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Kundenservice Prêt Nova",
 
     /* data — features */
-    "f1.title": "Antwort in 30 Minuten",
+    "f1.title": "Antwort innerhalb von 1 Werktag",
     "f1.text":
       "Unser Entscheidungsmodul analysiert Ihren Antrag in Echtzeit. Sofortige Grundsatz-Zusage, Auszahlung innerhalb von 24 h.",
     "f2.title": "Bankensicherheit",
@@ -1200,7 +1208,7 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.title": "Antrag ausfüllen",
     "s2.text": "Ein geführtes Formular in 4 Schritten, komplett online, mit automatischer Speicherung Ihres Fortschritts.",
     "s3.title": "Zusage erhalten",
-    "s3.text": "Automatisierte Analyse und anschließende Prüfung durch einen Berater. Grundsatz-Antwort in 30 Arbeitsminuten.",
+    "s3.text": "Automatisierte Analyse und anschließende Prüfung durch einen Berater. Grundsatz-Antwort in 1 Werktag.",
     "s4.title": "Unterschreiben und Gelder erhalten",
     "s4.text": "Zertifizierte elektronische eIDAS-Signatur, dann SEPA-Überweisung auf Ihr Konto innerhalb von 24 bis 48 Stunden.",
 
@@ -1222,7 +1230,7 @@ const content: Record<Lang, Record<string, string>> = {
     "t3.city": "Mailand · Geschäftsdarlehen 40.000 €",
 
     /* data — faqs */
-    q1: "Wie erhalte ich eine Antwort in 30 Minuten?",
+    q1: "Wie erhalte ich eine Antwort innerhalb von 1 Werktag?",
     a1:
       "Unser Analysemodul prüft die übermittelten Informationen automatisch und fragt unsere Bankpartner ab. In den Arbeitszeiten validiert anschließend ein Berater den Antrag, sodass eine Grundsatz-Zusage in rund dreißig Minuten vorliegt.",
     q2: "Ist der im Rechner angezeigte Zinssatz endgültig?",
@@ -1293,15 +1301,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Antrag gesendet",
     "apply.sentTitleName": "Antrag gesendet, {0}!",
     "apply.sentText":
-      "Ihr Antrag über {0} mit einer Laufzeit von {1} Monaten wird analysiert. Sie erhalten eine Grundsatz-Zusage an {2} innerhalb von 30 Arbeitsminuten.",
+      "Ihr Antrag über {0} mit einer Laufzeit von {1} Monaten wird analysiert. Sie erhalten eine Bestätigung an {2} und eine Grundsatz-Zusage innerhalb von 1 Werktag.",
     "apply.refLabel": "Aktenzeichen",
     "apply.monthlyStudied": "Geprüfte Monatsrate:",
     "apply.sendAdvisor": "An meinen Berater senden",
-    "apply.sendAdvisorText": "Übermitteln Sie Ihren Antrag per WhatsApp oder Gmail mit den Anhängen.",
+    "apply.sendAdvisorText": "Übermitteln Sie Ihren Antrag per WhatsApp oder Gmail — senden Sie keine Ausweise per Chat.",
     "apply.secureTitle": "Verschlüsselte Verbindung",
-    "apply.secure1": "AES-256-verschlüsselte Daten",
+    "apply.secure1": "Datenverarbeitung in der EU",
     "apply.secure2": "Zugelassene EU-Partner",
-    "apply.secure3": "Antwort in 30 Minuten",
+    "apply.secure3": "Antwort innerhalb von 1 Werktag",
     "apply.secure4": "Ohne Verpflichtung",
     "apply.promoBanner": "Aktionszins bis 12.05.2026",
     "apply.yourSim": "Ihre Simulation",
@@ -1343,20 +1351,20 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Online-calculator voor persoonlijke lening",
     "home.metaDesc":
-      "Online-calculator voor een persoonlijke lening: van 1.000 € tot 75.000 € tegen vaste rente. Antwoord binnen 30 minuten, veilig, transparant en ontworpen voor de eurozone.",
+      "Online-calculator voor een persoonlijke lening: van 1.000 € tot 75.000 € tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
     "home.ogDesc":
-      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 € tot 75.000 €, antwoord binnen 30 minuten, zonder verplichting.",
+      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 € tot 75.000 €, antwoord binnen 1 werkdag, zonder verplichting.",
     "home.eyebrow": "Verantwoord krediet in de eurozone",
     "home.h1a": "Online-calculator voor persoonlijke lening",
     "home.h1b": "online",
     "home.heroText":
-      "Krijg uw goedgekeurde lening in slechts 30 minuten. Veilig, transparant en ontworpen voor de eurozone: van 1.000 € tot 75.000 €, tegen vaste rente, zonder borg.",
+      "Simuleer een lening van 1.000 € tot 75.000 € tegen vaste rente, zonder borg. Voorlopige reactie binnen 1 werkdag. Het definitieve aanbod hangt af van de beoordeling van uw dossier.",
     "home.ctaSim": "Simulatie starten",
     "home.ctaApply": "Aanvraag indienen",
     "home.badge1": "Bankveiligheid",
     "home.badge2": "Gereguleerd in de EU",
-    "home.badge3": "Uitbetaling in 30 min",
-    "home.socialProof": "42.800 gefinancierde dossiers in Europa",
+    "home.badge3": "Antwoord in 1 werkdag",
+    "home.socialProof": "— gefinancierde dossiers in Europa",
     "home.floatLabel": "Voorlopige goedkeuring",
     "home.floatNote": "Dossiers worden direct behandeld",
     "home.simEyebrow": "Simulator",
@@ -1371,7 +1379,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Minder papierwerk, meer transparantie en iemand die bereikbaar is wanneer het erom gaat.",
     "home.howEyebrow": "Hoe werkt het",
-    "home.howTitle": "Vier stappen, 30 minuten op de teller",
+    "home.howTitle": "Vier stappen, vier duidelijke stappen",
     "home.howText":
       "Geen verplaatsingen, geen post. U begint op uw mobiel en eindigt met een elektronische handtekening.",
     "home.howCta": "Alle stappen bekijken",
@@ -1387,7 +1395,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Klantbeoordelingen",
     "home.revTitle": "Concrete projecten, serene beslissingen",
     "home.revNote1": "Gemiddelde score",
-    "home.revNote2": "op 42.800 geverifieerde beoordelingen.",
+    "home.revNote2": "op — geverifieerde beoordelingen.",
     "home.revCta": "Alle beoordelingen bekijken",
     "home.faqEyebrow": "Veelgestelde vragen",
     "home.faqTitle": "Wij beantwoorden uw vragen",
@@ -1396,7 +1404,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqCta": "Alles weten",
     "home.faqMore": "De 6 vragen bekijken",
     "home.ctaTitle": "Klaar om uw project te financieren?",
-    "home.ctaText": "Dien de aanvraag in minder dan 5 minuten in en ontvang binnen 30 minuten een voorlopige goedkeuring.",
+    "home.ctaText": "Dien de aanvraag in minder dan 5 minuten in en ontvang binnen 1 werkdag een voorlopige goedkeuring.",
     "home.ctaButton": "Mijn lening aanvragen",
     "home.ctaNote": "Zonder kosten · Zonder verplichting · Zonder borg",
     "home.howMore": "Bekijk alle 4 stappen in detail",
@@ -1405,7 +1413,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Onze calculator toont het kapitaal, de interesten, de zegelrechten en de dossierkosten. U weet precies wat u terugbetaalt.",
     "home.revText": "Gemiddelde beoordeling",
-    "home.revText2": "op 42 800 geverifieerde beoordelingen.",
+    "home.revText2": "op — geverifieerde beoordelingen.",
     "home.revMore": "Alle beoordelingen bekijken",
     "home.altHeroWoman": "Klant bekijkt haar lening op haar mobiel",
     "home.altKitchen": "Gerenoveerde keuken dankzij een renovatielening",
@@ -1458,14 +1466,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Hoe werkt het · Prêt Nova",
     "how.metaDesc":
-      "Ontdek de 4 stappen om een Prêt Nova-lening te verkrijgen: simulatie, aanvraag, akkoord, handtekening. Antwoord binnen 30 minuten.",
+      "Ontdek de 4 stappen om een Prêt Nova-lening te verkrijgen: simulatie, aanvraag, akkoord, handtekening. Antwoord binnen 1 werkdag.",
     "how.ogDesc": "Simulatie, aanvraag, akkoord, handtekening. Krijg uw lening in 4 eenvoudige stappen.",
     "how.eyebrow": "Proces",
     "how.h1": "Hoe werkt het",
     "how.heroText":
       "Een financiering in 4 stappen, zonder verplaatsingen, zonder papier. Van de eerste klik tot de elektronische handtekening.",
     "how.ctaTitle": "Klaar om in actie te komen?",
-    "how.ctaText": "Dien uw aanvraag in 4 minuten in en ontvang binnen 30 minuten een antwoord.",
+    "how.ctaText": "Dien uw aanvraag in 4 minuten in en ontvang binnen 1 werkdag een antwoord.",
     "how.ctaButton": "Mijn lening aanvragen",
     "how.trustTitle": "Waarom Prêt Nova kiezen?",
     "how.trust1Title": "Vaste rente gegarandeerd",
@@ -1478,18 +1486,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Klantbeoordelingen · Prêt Nova",
     "rev.metaDesc":
-      "Ontdek de beoordelingen van onze klanten: Camille, Yanis, Sofia en duizenden anderen vertrouwen ons. Score 4,8/5.",
-    "rev.ogDesc": "42.800 gefinancierde dossiers. Score 4,8/5. Ontdek de beoordelingen van onze klanten.",
+      "Ontdek de beoordelingen van onze klanten: Camille, Yanis, Sofia en duizenden anderen vertrouwen ons. Voorbeelden van projecten.",
+    "rev.ogDesc": "— gefinancierde dossiers. Voorbeelden van projecten. Ontdek de beoordelingen van onze klanten.",
     "rev.eyebrow": "Klantbeoordelingen",
     "rev.h1": "Zij vertrouwden ons",
-    "rev.heroText": "Concrete projecten, serene beslissingen. Meer dan 42.800 gefinancierde dossiers in de eurozone.",
-    "rev.verified": "42.800 geverifieerde beoordelingen",
+    "rev.heroText": "Concrete projecten, serene beslissingen. Meer dan — gefinancierde dossiers in de eurozone.",
+    "rev.verified": "— geverifieerde beoordelingen",
     "rev.stat1": "Gefinancierde dossiers",
     "rev.stat2": "Gemiddelde score",
     "rev.stat3": "Gemiddelde reactie",
     "rev.stat4": "Acceptatiegraad",
     "rev.ctaTitle": "Sluit u aan bij onze tevreden klanten",
-    "rev.ctaText": "Gratis simulatie, antwoord binnen 30 minuten, uitbetaling binnen 24 u.",
+    "rev.ctaText": "Gratis simulatie, antwoord binnen 1 werkdag, uitbetaling binnen 24 u.",
     "rev.ctaButton": "Aanvraag indienen",
 
     /* FAQ */
@@ -1511,7 +1519,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Klantenservice Prêt Nova",
 
     /* data — features */
-    "f1.title": "Antwoord binnen 30 minuten",
+    "f1.title": "Antwoord binnen 1 werkdag",
     "f1.text":
       "Onze beslissingsmotor analyseert uw dossier in realtime. Onmiddellijke voorlopige goedkeuring, uitbetaling binnen 24 u.",
     "f2.title": "Bankveiligheid",
@@ -1533,7 +1541,7 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.title": "Vul de aanvraag in",
     "s2.text": "Een begeleid formulier in 4 stappen, volledig online, met automatische opslag van uw voortgang.",
     "s3.title": "Ontvang het akkoord",
-    "s3.text": "Geautomatiseerde analyse en validatie door een adviseur. Voorlopig antwoord binnen 30 werkminuten.",
+    "s3.text": "Geautomatiseerde analyse en validatie door een adviseur. Voorlopig antwoord binnen 1 werkdag.",
     "s4.title": "Onderteken en ontvang de middelen",
     "s4.text": "Gecertificeerde elektronische eIDAS-handtekening, daarna SEPA-overboeking naar uw rekening binnen 24 tot 48 uur.",
 
@@ -1555,7 +1563,7 @@ const content: Record<Lang, Record<string, string>> = {
     "t3.city": "Milaan · Professionele lening 40.000 €",
 
     /* data — faqs */
-    q1: "Hoe krijg ik binnen 30 minuten een antwoord?",
+    q1: "Hoe krijg ik binnen 1 werkdag een antwoord?",
     a1:
       "Onze analysemotor verifieert automatisch de verstrekte informatie en raadpleegt onze bankpartners. Tijdens de werkuren valideert een adviseur daarna het dossier, wat leidt tot een voorlopige goedkeuring in ongeveer dertig minuten.",
     q2: "Is de rente in de simulator definitief?",
@@ -1626,15 +1634,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Aanvraag verzonden",
     "apply.sentTitleName": "Aanvraag verzonden, {0}!",
     "apply.sentText":
-      "Uw aanvraag van {0} op {1} maanden wordt geanalyseerd. U ontvangt een voorlopige goedkeuring op {2} binnen 30 werkminuten.",
+      "Uw aanvraag van {0} op {1} maanden wordt geanalyseerd. U ontvangt een bevestiging op {2} en een voorlopige goedkeuring binnen 1 werkdag.",
     "apply.refLabel": "Dossierreferentie",
     "apply.monthlyStudied": "Bestudeerde maandlast:",
     "apply.sendAdvisor": "Naar mijn adviseur verzenden",
-    "apply.sendAdvisorText": "Verstuur uw dossier via WhatsApp of Gmail met uw bijlagen.",
+    "apply.sendAdvisorText": "Verstuur uw dossier via WhatsApp of Gmail — stuur geen identiteitsbewijs via chat.",
     "apply.secureTitle": "Versleutelde verbinding",
-    "apply.secure1": "Gegevens versleuteld met AES-256",
+    "apply.secure1": "Gegevens verwerkt in de EU",
     "apply.secure2": "Gecertificeerde EU-partners",
-    "apply.secure3": "Antwoord binnen 30 minuten",
+    "apply.secure3": "Antwoord binnen 1 werkdag",
     "apply.secure4": "Zonder verplichting",
     "apply.promoBanner": "Actietarief tot 12/05/2026",
     "apply.yourSim": "Uw simulatie",
@@ -1676,20 +1684,20 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Simulador de empréstimo pessoal online",
     "home.metaDesc":
-      "Simulador de empréstimo pessoal online: de 1 000 € a 75 000 € a taxa fixa. Resposta em 30 minutos, seguro, transparente e pensado para a zona euro.",
+      "Simulador de empréstimo pessoal online: de 1 000 € a 75 000 € a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
     "home.ogDesc":
-      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 € a 75 000 €, resposta em 30 minutos, sem compromisso.",
+      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 € a 75 000 €, resposta em 1 dia útil, sem compromisso.",
     "home.eyebrow": "Crédito responsável na zona euro",
     "home.h1a": "Simulador de empréstimo pessoal",
     "home.h1b": "online",
     "home.heroText":
-      "Obtenha o seu empréstimo aprovado em apenas 30 minutos. Seguro, transparente e pensado para a zona euro: de 1 000 € a 75 000 €, a taxa fixa, sem fiador.",
+      "Simule um empréstimo de 1 000 € a 75 000 € a taxa fixa, sem fiador. Resposta de princípio em 1 dia útil. A oferta definitiva depende da análise do processo.",
     "home.ctaSim": "Iniciar a simulação",
     "home.ctaApply": "Fazer o meu pedido",
     "home.badge1": "Segurança bancária",
     "home.badge2": "Regulado na UE",
-    "home.badge3": "Entrega em 30 min",
-    "home.socialProof": "42 800 processos financiados na Europa",
+    "home.badge3": "Resposta em 1 dia útil",
+    "home.socialProof": "— processos financiados na Europa",
     "home.floatLabel": "Acordo de princípio",
     "home.floatNote": "Processos tratados em direto",
     "home.simEyebrow": "Simulador",
@@ -1704,7 +1712,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Menos burocracia, mais transparência e uma pessoa contactável quando for preciso.",
     "home.howEyebrow": "Como funciona",
-    "home.howTitle": "Quatro passos, 30 minutos no cronómetro",
+    "home.howTitle": "Quatro passos, quatro passos claros",
     "home.howText":
       "Sem deslocações, sem correio. Começa no telemóvel e termina com uma assinatura eletrónica.",
     "home.howCta": "Ver todos os passos",
@@ -1720,7 +1728,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Opiniões de clientes",
     "home.revTitle": "Projetos concretos, decisões serenas",
     "home.revNote1": "Nota média",
-    "home.revNote2": "em 42 800 opiniões verificadas.",
+    "home.revNote2": "em — opiniões verificadas.",
     "home.revCta": "Ver todas as opiniões",
     "home.faqEyebrow": "Perguntas frequentes",
     "home.faqTitle": "Respondemos às suas dúvidas",
@@ -1730,7 +1738,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqMore": "Ver as 6 perguntas",
     "home.ctaTitle": "Pronto para financiar o seu projeto?",
     "home.ctaText":
-      "Preencha o pedido em menos de 5 minutos e receba uma resposta de princípio em 30 minutos.",
+      "Preencha o pedido em menos de 5 minutos e receba uma resposta de princípio em 1 dia útil.",
     "home.ctaButton": "Pedir o meu empréstimo",
     "home.ctaNote": "Sem comissões · Sem compromisso · Sem fiador",
     "home.howMore": "Ver as 4 etapas em detalhe",
@@ -1739,7 +1747,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "O nosso simulador detalha o capital, os juros, os impostos de selo e as comissões de abertura. Sabe exatamente o que está a pagar.",
     "home.revText": "Nota média",
-    "home.revText2": "em 42 800 avaliações verificadas.",
+    "home.revText2": "em — avaliações verificadas.",
     "home.revMore": "Ver todas as opiniões",
     "home.altHeroWoman": "Cliente a consultar o seu empréstimo no telemóvel",
     "home.altKitchen": "Cozinha renovada graças a um empréstimo para obras",
@@ -1792,14 +1800,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Como funciona · Prêt Nova",
     "how.metaDesc":
-      "Descubra os 4 passos para obter um empréstimo Prêt Nova: simulação, pedido, acordo, assinatura. Resposta em 30 minutos.",
+      "Descubra os 4 passos para obter um empréstimo Prêt Nova: simulação, pedido, acordo, assinatura. Resposta em 1 dia útil.",
     "how.ogDesc": "Simulação, pedido, acordo, assinatura. Obtenha o seu empréstimo em 4 passos simples.",
     "how.eyebrow": "Processo",
     "how.h1": "Como funciona",
     "how.heroText":
       "Um financiamento em 4 passos, sem deslocações, sem papel. Do primeiro clique à assinatura eletrónica.",
     "how.ctaTitle": "Pronto para agir?",
-    "how.ctaText": "Preencha o seu pedido em 4 minutos e receba uma resposta em menos de 30 minutos.",
+    "how.ctaText": "Preencha o seu pedido em 4 minutos e receba uma resposta em 1 dia útil.",
     "how.ctaButton": "Pedir o meu empréstimo",
     "how.trustTitle": "Porquê escolher a Prêt Nova?",
     "how.trust1Title": "Taxa fixa garantida",
@@ -1812,18 +1820,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Opiniões de clientes · Prêt Nova",
     "rev.metaDesc":
-      "Descubra as opiniões dos nossos clientes: Camille, Yanis, Sofia e milhares de outros confiam em nós. Nota 4,8/5.",
-    "rev.ogDesc": "42 800 processos financiados. Nota 4,8/5. Descubra as opiniões dos nossos clientes.",
+      "Descubra as opiniões dos nossos clientes: Camille, Yanis, Sofia e milhares de outros confiam em nós. Exemplos de projetos.",
+    "rev.ogDesc": "— processos financiados. Exemplos de projetos. Descubra as opiniões dos nossos clientes.",
     "rev.eyebrow": "Opiniões de clientes",
     "rev.h1": "Confiram em nós",
-    "rev.heroText": "Projetos concretos, decisões serenas. Mais de 42 800 processos financiados na zona euro.",
-    "rev.verified": "42 800 opiniões verificadas",
+    "rev.heroText": "Projetos concretos, decisões serenas. Mais de — processos financiados na zona euro.",
+    "rev.verified": "— opiniões verificadas",
     "rev.stat1": "Processos financiados",
     "rev.stat2": "Nota média",
     "rev.stat3": "Resposta média",
     "rev.stat4": "Taxa de aceitação",
     "rev.ctaTitle": "Junte-se aos nossos clientes satisfeitos",
-    "rev.ctaText": "Simulação gratuita, resposta em 30 minutos, desembolso em 24 h.",
+    "rev.ctaText": "Simulação gratuita, resposta em 1 dia útil, desembolso em 24 h.",
     "rev.ctaButton": "Fazer o meu pedido",
 
     /* FAQ */
@@ -1845,7 +1853,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Serviço de apoio ao cliente Prêt Nova",
 
     /* data — features */
-    "f1.title": "Resposta em 30 minutos",
+    "f1.title": "Resposta em 1 dia útil",
     "f1.text":
       "O nosso motor de decisão analisa o seu processo em tempo real. Acordo de princípio imediato, desembolso em 24 h.",
     "f2.title": "Segurança bancária",
@@ -1867,7 +1875,7 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.title": "Preencha o pedido",
     "s2.text": "Um formulário guiado em 4 passos, totalmente online, com guarda automática do seu progresso.",
     "s3.title": "Receba o acordo",
-    "s3.text": "Análise automatizada e validação por um consultor. Resposta de princípio em 30 minutos úteis.",
+    "s3.text": "Análise automatizada e validação por um consultor. Resposta de princípio em 1 dia útil úteis.",
     "s4.title": "Assine e receba os fundos",
     "s4.text": "Assinatura eletrónica certificada eIDAS e transferência SEPA para a sua conta em 24 a 48 horas.",
 
@@ -1889,7 +1897,7 @@ const content: Record<Lang, Record<string, string>> = {
     "t3.city": "Milão · Empréstimo profissional 40 000 €",
 
     /* data — faqs */
-    q1: "Como obter uma resposta em 30 minutos?",
+    q1: "Como obter uma resposta em 1 dia útil?",
     a1:
       "O nosso motor de análise verifica automaticamente as informações enviadas e consulta os nossos parceiros bancários. Em horário útil, um consultor valida depois o processo, o que permite um acordo de princípio em cerca de trinta minutos.",
     q2: "A taxa apresentada no simulador é definitiva?",
@@ -1960,15 +1968,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Pedido enviado",
     "apply.sentTitleName": "Pedido enviado, {0}!",
     "apply.sentText":
-      "O seu pedido de {0} a {1} meses está em análise. Receberá uma resposta de princípio em {2} dentro de 30 minutos úteis.",
+      "O seu pedido de {0} a {1} meses está em análise. Receberá uma confirmação em {2} e uma resposta de princípio em 1 dia útil.",
     "apply.refLabel": "Referência do processo",
     "apply.monthlyStudied": "Mensalidade estudada:",
     "apply.sendAdvisor": "Enviar ao meu consultor",
-    "apply.sendAdvisorText": "Transmita o seu processo por WhatsApp ou Gmail com os anexos.",
+    "apply.sendAdvisorText": "Transmita o seu processo por WhatsApp ou Gmail — não envie o documento de identidade por chat.",
     "apply.secureTitle": "Ligação encriptada",
-    "apply.secure1": "Dados encriptados AES-256",
+    "apply.secure1": "Dados tratados na UE",
     "apply.secure2": "Parceiros acreditados da UE",
-    "apply.secure3": "Resposta em 30 minutos",
+    "apply.secure3": "Resposta em 1 dia útil",
     "apply.secure4": "Sem compromisso",
     "apply.promoBanner": "Tarifa promocional até 12/05/2026",
     "apply.yourSim": "A sua simulação",
@@ -2010,20 +2018,20 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "Prêt Nova · Simulatore di prestito personale online",
     "home.metaDesc":
-      "Simulatore di prestito personale online: da 1 000 € a 75 000 € a tasso fisso. Risposta in 30 minuti, sicuro, trasparente e pensato per la zona euro.",
+      "Simulatore di prestito personale online: da 1 000 € a 75 000 € a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
     "home.ogDesc":
-      "Simula e ottieni il tuo prestito personale online. Da 1 000 € a 75 000 €, risposta in 30 minuti, senza impegno.",
+      "Simula e ottieni il tuo prestito personale online. Da 1 000 € a 75 000 €, risposta entro 1 giorno lavorativo, senza impegno.",
     "home.eyebrow": "Credito responsabile nella zona euro",
     "home.h1a": "Simulatore di prestito personale",
     "home.h1b": "online",
     "home.heroText":
-      "Ottieni il tuo prestito approvato in soli 30 minuti. Sicuro, trasparente e pensato per la zona euro: da 1 000 € a 75 000 €, a tasso fisso, senza garante.",
+      "Ottieni il tuo prestito approvato entro 1 giorno lavorativo. Sicuro, trasparente e pensato per la zona euro: da 1 000 € a 75 000 €, a tasso fisso, senza garante.",
     "home.ctaSim": "Avvia la simulazione",
     "home.ctaApply": "Invia la richiesta",
     "home.badge1": "Sicurezza bancaria",
     "home.badge2": "Regolamentato nell'UE",
-    "home.badge3": "Erogazione in 30 min",
-    "home.socialProof": "42 800 pratiche finanziate in Europa",
+    "home.badge3": "Risposta in 1 giorno lavorativo",
+    "home.socialProof": "— pratiche finanziate in Europa",
     "home.floatLabel": "Accordo di principio",
     "home.floatNote": "Pratiche gestite in diretta",
     "home.simEyebrow": "Simulatore",
@@ -2038,7 +2046,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.featText":
       "Meno burocrazia, più trasparenza e una persona raggiungibile quando serve.",
     "home.howEyebrow": "Come funziona",
-    "home.howTitle": "Quattro passaggi, 30 minuti al cronometro",
+    "home.howTitle": "Quattro passaggi, quattro passaggi chiari",
     "home.howText":
       "Nessuno spostamento, nessuna spedizione postale. Inizi dal telefono e finisci con una firma elettronica.",
     "home.howCta": "Vedi tutti i passaggi",
@@ -2054,7 +2062,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.revEyebrow": "Recensioni dei clienti",
     "home.revTitle": "Progetti concreti, decisioni serene",
     "home.revNote1": "Voto medio",
-    "home.revNote2": "su 42 800 recensioni verificate.",
+    "home.revNote2": "su — recensioni verificate.",
     "home.revCta": "Vedi tutte le recensioni",
     "home.faqEyebrow": "Domande frequenti",
     "home.faqTitle": "Rispondiamo ai tuoi dubbi",
@@ -2064,7 +2072,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.faqMore": "Vedi le 6 domande",
     "home.ctaTitle": "Pronto a finanziare il tuo progetto?",
     "home.ctaText":
-      "Completa la richiesta in meno di 5 minuti e ricevi un accordo di principio in 30 minuti.",
+      "Completa la richiesta in meno di 5 minuti e ricevi un accordo di principio entro 1 giorno lavorativo.",
     "home.ctaButton": "Richiedi il mio prestito",
     "home.ctaNote": "Senza spese · Senza impegno · Senza garante",
     "home.howMore": "Vedi tutti e 4 i passaggi",
@@ -2073,7 +2081,7 @@ const content: Record<Lang, Record<string, string>> = {
     "home.transpText":
       "Il nostro simulatore dettaglia capitale, interessi, imposte di bollo e spese di apertura. Sai esattamente cosa stai rimborsando.",
     "home.revText": "Voto medio",
-    "home.revText2": "su 42 800 recensioni verificate.",
+    "home.revText2": "su — recensioni verificate.",
     "home.revMore": "Vedi tutte le recensioni",
     "home.altHeroWoman": "Cliente che consulta il suo prestito sul telefono",
     "home.altKitchen": "Cucina rinnovata grazie a un prestito per lavori",
@@ -2126,14 +2134,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* How it works */
     "how.title": "Come funziona · Prêt Nova",
     "how.metaDesc":
-      "Scopri i 4 passaggi per ottenere un prestito Prêt Nova: simulazione, richiesta, accordo, firma. Risposta in 30 minuti.",
+      "Scopri i 4 passaggi per ottenere un prestito Prêt Nova: simulazione, richiesta, accordo, firma. Risposta entro 1 giorno lavorativo.",
     "how.ogDesc": "Simulazione, richiesta, accordo, firma. Ottieni il tuo prestito in 4 semplici passaggi.",
     "how.eyebrow": "Processo",
     "how.h1": "Come funziona",
     "how.heroText":
       "Un finanziamento in 4 passaggi, senza spostamenti, senza carta. Dal primo clic alla firma elettronica.",
     "how.ctaTitle": "Pronto ad agire?",
-    "how.ctaText": "Completa la tua richiesta in 4 minuti e ricevi una risposta entro 30 minuti.",
+    "how.ctaText": "Completa la tua richiesta in 4 minuti e ricevi una risposta entro 1 giorno lavorativo.",
     "how.ctaButton": "Richiedi il mio prestito",
     "how.trustTitle": "Perché scegliere Prêt Nova?",
     "how.trust1Title": "Tasso fisso garantito",
@@ -2146,18 +2154,18 @@ const content: Record<Lang, Record<string, string>> = {
     /* Reviews */
     "rev.title": "Recensioni dei clienti · Prêt Nova",
     "rev.metaDesc":
-      "Scopri le recensioni dei nostri clienti: Camille, Yanis, Sofia e migliaia di altre persone si fidano di noi. Voto 4,8/5.",
-    "rev.ogDesc": "42 800 pratiche finanziate. Voto 4,8/5. Scopri le recensioni dei nostri clienti.",
+      "Scopri le recensioni dei nostri clienti: Camille, Yanis, Sofia e migliaia di altre persone si fidano di noi. Esempi di progetti.",
+    "rev.ogDesc": "— pratiche finanziate. Esempi di progetti. Scopri le recensioni dei nostri clienti.",
     "rev.eyebrow": "Recensioni dei clienti",
     "rev.h1": "Hanno avuto fiducia in noi",
-    "rev.heroText": "Progetti concreti, decisioni serene. Più di 42 800 pratiche finanziate nella zona euro.",
-    "rev.verified": "42 800 recensioni verificate",
+    "rev.heroText": "Progetti concreti, decisioni serene. Più di — pratiche finanziate nella zona euro.",
+    "rev.verified": "— recensioni verificate",
     "rev.stat1": "Pratiche finanziate",
     "rev.stat2": "Voto medio",
     "rev.stat3": "Risposta media",
     "rev.stat4": "Tasso di accettazione",
     "rev.ctaTitle": "Unisciti ai nostri clienti soddisfatti",
-    "rev.ctaText": "Simulazione gratuita, risposta in 30 minuti, erogazione entro 24 h.",
+    "rev.ctaText": "Simulazione gratuita, risposta entro 1 giorno lavorativo, erogazione entro 24 h.",
     "rev.ctaButton": "Invia la richiesta",
 
     /* FAQ */
@@ -2179,7 +2187,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.alt": "Servizio clienti Prêt Nova",
 
     /* data — features */
-    "f1.title": "Risposta in 30 minuti",
+    "f1.title": "Risposta entro 1 giorno lavorativo",
     "f1.text":
       "Il nostro motore di decisione analizza la tua pratica in tempo reale. Accordo di principio immediato, erogazione entro 24 h.",
     "f2.title": "Sicurezza bancaria",
@@ -2201,7 +2209,7 @@ const content: Record<Lang, Record<string, string>> = {
     "s2.title": "Completa la richiesta",
     "s2.text": "Un modulo guidato in 4 passaggi, completamente online, con salvataggio automatico dei progressi.",
     "s3.title": "Ricevi l'accordo",
-    "s3.text": "Analisi automatizzata e validazione da parte di un consulente. Risposta di principio in 30 minuti lavorativi.",
+    "s3.text": "Analisi automatizzata e validazione da parte di un consulente. Risposta di principio entro 1 giorno lavorativo lavorativi.",
     "s4.title": "Firma e ricevi i fondi",
     "s4.text": "Firma elettronica certificata eIDAS, poi bonifico SEPA sul tuo conto entro 24-48 ore.",
 
@@ -2223,7 +2231,7 @@ const content: Record<Lang, Record<string, string>> = {
     "t3.city": "Milano · Prestito professionale 40 000 €",
 
     /* data — faqs */
-    q1: "Come ottenere una risposta in 30 minuti?",
+    q1: "Come ottenere una risposta entro 1 giorno lavorativo?",
     a1:
       "Il nostro motore di analisi verifica automaticamente le informazioni trasmesse e interroga i nostri partner bancari. Negli orari lavorativi, un consulente valida poi la pratica, consentendo un accordo di principio in circa trenta minuti.",
     q2: "Il tasso mostrato nel simulatore è definitivo?",
@@ -2294,15 +2302,15 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.sentTitle": "Richiesta inviata",
     "apply.sentTitleName": "Richiesta inviata, {0}!",
     "apply.sentText":
-      "La tua richiesta di {0} su {1} mesi è in analisi. Riceverai un accordo di principio a {2} entro 30 minuti lavorativi.",
+      "La tua richiesta di {0} su {1} mesi è in analisi. Riceverai una conferma a {2} e un accordo di principio entro 1 giorno lavorativo.",
     "apply.refLabel": "Riferimento pratica",
     "apply.monthlyStudied": "Rata studiata:",
     "apply.sendAdvisor": "Invia al mio consulente",
-    "apply.sendAdvisorText": "Trasmetti la tua pratica via WhatsApp o Gmail con gli allegati.",
+    "apply.sendAdvisorText": "Trasmetti la tua pratica via WhatsApp o Gmail — non inviare documenti d'identità in chat.",
     "apply.secureTitle": "Connessione cifrata",
-    "apply.secure1": "Dati cifrati AES-256",
+    "apply.secure1": "Dati trattati nell'UE",
     "apply.secure2": "Partner accreditati UE",
-    "apply.secure3": "Risposta in 30 minuti",
+    "apply.secure3": "Risposta entro 1 giorno lavorativo",
     "apply.secure4": "Senza impegno",
     "apply.promoBanner": "Tariffa promozionale fino al 12/05/2026",
     "apply.yourSim": "La tua simulazione",

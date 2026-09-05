@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { langNames, t, type Lang } from "../lib/locale";
 import { useLanguage } from "../lib/LanguageContext";
-import { PHONE_DISPLAY, telHref } from "../lib/contact";
+import { PHONE_DISPLAY, telHref, whatsappUrl, WHATSAPP_GREETING } from "../lib/contact";
 
 const linkHrefs = [
   "index.html#simulateur",
@@ -107,9 +107,9 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-slate-200 bg-white px-5 pb-6 shadow-xl lg:hidden">
+        <div className="border-t border-slate-200 bg-white px-5 pb-6 shadow-xl xl:hidden">
           <nav className="flex flex-col py-2">
-            {links.map((l) => (
+            {links.slice(0, 3).map((l) => (
               <a
                 key={l.href}
                 href={l.href}
@@ -121,10 +121,12 @@ export default function Header() {
             ))}
           </nav>
           <a
-            href={telHref}
-            className="mb-3 flex items-center gap-2 px-3 text-sm font-semibold text-slate-700"
+            href={whatsappUrl(WHATSAPP_GREETING)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mb-3 flex items-center gap-2 px-3 text-sm font-semibold text-emerald-700"
           >
-            <Phone className="h-4 w-4 shrink-0" /> {PHONE_DISPLAY}
+            WhatsApp · {PHONE_DISPLAY}
           </a>
           <a
             href="demande.html"
