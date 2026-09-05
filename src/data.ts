@@ -19,9 +19,9 @@ export const photos = {
 };
 
 export const avatars = {
-  camille: { initials: "CR", color: "bg-nova-600" },
-  yanis: { initials: "YB", color: "bg-mint-600" },
-  sofia: { initials: "SM", color: "bg-nova-800" },
+  camille: { initials: "LG", color: "bg-nova-600" },
+  yanis: { initials: "MR", color: "bg-mint-600" },
+  sofia: { initials: "AP", color: "bg-nova-800" },
   thomas: { initials: "TM", color: "bg-nova-400" },
 };
 
@@ -45,29 +45,29 @@ export const steps = [
 
 export const stats = [
   { value: 75000, suffix: " €", labelKey: "stat1" },
-  { value: 30, suffix: " min", labelKey: "stat2" },
-  { value: 42800, suffix: "+", labelKey: "stat3" },
-  { value: 94, suffix: " %", labelKey: "stat4" },
+  { value: 1000, suffix: " €", labelKey: "stat2" },
+  { value: 14, suffix: " j", labelKey: "stat3" },
+  { value: 18, suffix: " m", labelKey: "stat4" },
 ];
 
 export const testimonials = [
   {
     quoteKey: "t1.quote",
-    name: "Camille Rousseau",
+    name: "Laura G.",
     cityKey: "t1.city",
     initials: avatars.camille.initials,
     color: avatars.camille.color,
   },
   {
     quoteKey: "t2.quote",
-    name: "Yanis Berthier",
+    name: "Miguel R.",
     cityKey: "t2.city",
     initials: avatars.yanis.initials,
     color: avatars.yanis.color,
   },
   {
     quoteKey: "t3.quote",
-    name: "Sofia Marchetti",
+    name: "Ana P.",
     cityKey: "t3.city",
     initials: avatars.sofia.initials,
     color: avatars.sofia.color,

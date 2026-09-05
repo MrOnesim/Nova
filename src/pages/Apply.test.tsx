@@ -68,8 +68,8 @@ describe("Apply page", () => {
     await user.type(screen.getByPlaceholderText("Camille"), "Jean");
     await user.type(screen.getByPlaceholderText("Rousseau"), "Dupont");
     await user.type(screen.getByPlaceholderText("camille@email.com"), "jean@test.com");
-    await user.type(screen.getByPlaceholderText("06 12 34 56 78"), "0612345678");
-    await user.type(screen.getByPlaceholderText("Lyon"), "Paris");
+    await user.type(screen.getByPlaceholderText("612 34 56 78"), "612345678");
+    await user.type(screen.getByPlaceholderText("Zaragoza"), "Zaragoza");
     await user.type(screen.getByLabelText("Date de naissance"), "1990-05-15");
 
     await user.click(screen.getByText("Continuer"));

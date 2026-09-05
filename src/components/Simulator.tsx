@@ -185,7 +185,7 @@ export default function Simulator({
                 kind === k ? "bg-white text-nova-700 shadow-md" : "text-slate-500 hover:text-nova-700"
               }`}
             >
-              <Icon className="h-4.5 w-4.5" /> {pt(lang, labelKey)}
+              <Icon className="h-4 w-4 shrink-0" /> {pt(lang, labelKey)}
             </button>
           ))}
         </div>
@@ -202,7 +202,7 @@ export default function Simulator({
                 key={labelKey as string}
                 className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-600"
               >
-                <I className="h-3.5 w-3.5 text-mint-500" /> {pt(lang, labelKey as string)}
+                <I className="h-3.5 w-3.5 shrink-0 text-mint-500" /> {pt(lang, labelKey as string)}
               </span>
             );
           })}
@@ -227,7 +227,7 @@ export default function Simulator({
                       : "border-slate-200 bg-white text-slate-600 hover:border-nova-300"
                   }`}
                 >
-                  <Icon className={`h-4.5 w-4.5 shrink-0 ${active ? "text-nova-600" : "text-slate-400"}`} />
+                  <Icon className={`h-4 w-4 shrink-0 ${active ? "text-nova-600" : "text-slate-400"}`} />
                   <span className="leading-tight">{pt(lang, p.labelKey)}</span>
                 </button>
               );
@@ -303,7 +303,7 @@ export default function Simulator({
                         : "border-slate-200 bg-white hover:border-nova-300"
                     }`}
                   >
-                    <Icon className={`h-5 w-5 ${active ? "text-nova-600" : "text-slate-400"}`} />
+                    <Icon className={`h-5 w-5 shrink-0 ${active ? "text-nova-600" : "text-slate-400"}`} />
                     <p className={`mt-2 text-sm font-extrabold ${active ? "text-nova-800" : "text-slate-700"}`}>
                       {pt(lang, labelKey)}
                     </p>

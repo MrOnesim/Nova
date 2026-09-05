@@ -9,10 +9,10 @@ export type CountryInfo = {
 };
 
 const countries: CountryInfo[] = [
+  { code: "ES", name: "Espagne", phonePrefix: "+34", phoneExample: "612 34 56 78", currency: "€", locale: "es-ES", lang: "es" },
   { code: "FR", name: "France", phonePrefix: "+33", phoneExample: "06 12 34 56 78", currency: "€", locale: "fr-FR", lang: "fr" },
   { code: "BE", name: "Belgique", phonePrefix: "+32", phoneExample: "04 78 90 12 34", currency: "€", locale: "fr-BE", lang: "fr" },
   { code: "LU", name: "Luxembourg", phonePrefix: "+352", phoneExample: "621 123 456", currency: "€", locale: "fr-LU", lang: "fr" },
-  { code: "ES", name: "Espagne", phonePrefix: "+34", phoneExample: "612 34 56 78", currency: "€", locale: "es-ES", lang: "es" },
   { code: "IT", name: "Italie", phonePrefix: "+39", phoneExample: "345 123 45 67", currency: "€", locale: "it-IT", lang: "it" },
   { code: "PT", name: "Portugal", phonePrefix: "+351", phoneExample: "912 345 678", currency: "€", locale: "pt-PT", lang: "pt" },
   { code: "DE", name: "Allemagne", phonePrefix: "+49", phoneExample: "0151 12345678", currency: "€", locale: "de-DE", lang: "de" },

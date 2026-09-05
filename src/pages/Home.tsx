@@ -10,7 +10,6 @@ import {
   LockKeyhole,
   Quote,
   ShieldCheck,
-  Star,
   UserCheck,
   Zap,
 } from "lucide-react";
@@ -54,21 +53,27 @@ export default function Home() {
         <meta property="og:title" content={pt(lang, "home.title")} />
         <meta property="og:description" content={pt(lang, "home.ogDesc")} />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://pretnova.example" />
-        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:url" content="https://pretnova.es" />
+        <meta property="og:locale" content="es_ES" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "FinancialService",
           name: "Prêt Nova",
           description: "Simulateur et intermédiation en crédit à la consommation.",
-          url: "https://pretnova.example",
-          areaServed: "EU",
-          feesAndCommissionsSpecification: "https://pretnova.example/information-precontractuelle",
+          url: "https://pretnova.es",
+          areaServed: ["ES", "EU"],
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Zaragoza",
+            addressCountry: "ES",
+          },
+          feesAndCommissionsSpecification: "https://pretnova.es/information-precontractuelle",
           contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+33-7-56-91-67-74",
+            telephone: "+34-742-008-4822",
             contactType: "customer service",
-            availableLanguage: ["French"],
+            availableLanguage: ["Spanish", "French"],
+            hoursAvailable: "Mo-Sa 09:00-19:00",
           },
           offers: {
             "@type": "LoanOrCredit",
@@ -132,7 +137,7 @@ export default function Home() {
                     key={label as string}
                     className="flex items-center gap-2 text-sm font-semibold text-slate-700"
                   >
-                    <I className="h-4.5 w-4.5 text-mint-500" />
+                    <I className="h-[18px] w-[18px] shrink-0 text-mint-500" />
                     {label as string}
                   </span>
                 );
@@ -149,18 +154,10 @@ export default function Home() {
                     {t.initials}
                   </span>
                 ))}
-                <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-white bg-nova-600 text-[11px] font-bold text-white">
-                  +42k
-                </span>
               </div>
               <div>
-                <div className="flex items-center gap-1">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
-                  ))}
-                  <span className="ml-1 text-sm font-bold text-nova-950">4,8/5</span>
-                </div>
-                <p className="text-xs text-slate-500">{pt(lang, "home.socialProof")}</p>
+                <p className="text-sm font-bold text-nova-950">{pt(lang, "home.socialProof")}</p>
+                <p className="text-xs text-slate-500">{pt(lang, "rev.disclaimer")}</p>
               </div>
             </div>
           </div>
@@ -280,8 +277,8 @@ export default function Home() {
                 className="reveal group rounded-3xl border border-slate-200/80 bg-white p-7 transition hover:-translate-y-1 hover:border-nova-200 hover:shadow-[0_28px_60px_-32px_rgba(14,42,114,0.4)]"
                 style={{ animationDelay: `${i * 70}ms` }}
               >
-                <span className="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-nova-50 p-3.5 text-nova-600 transition group-hover:bg-nova-600 group-hover:text-white">
-                  <Icon className="h-6 w-6" strokeWidth={2.2} />
+                <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-nova-50 text-nova-600 transition group-hover:bg-nova-600 group-hover:text-white">
+                  <Icon className="h-6 w-6 shrink-0" strokeWidth={2.2} />
                 </span>
                 <h3 className="mt-5 text-lg font-bold text-nova-950">{pt(lang, f.titleKey)}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{pt(lang, f.textKey)}</p>
@@ -381,7 +378,7 @@ export default function Home() {
           </div>
           <div className="reveal">
             <Eyebrow>{pt(lang, "home.transpEyebrow")}</Eyebrow>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-ext-4xl">
               {pt(lang, "home.transpTitle")}
             </h2>
             <p className="mt-4 text-lg text-slate-600">
@@ -412,7 +409,7 @@ export default function Home() {
             {pt(lang, "home.revTitle")}
           </h2>
           <p className="reveal mt-4 text-slate-600">
-            {pt(lang, "home.revText")} <strong className="text-nova-950">4,8/5</strong> {pt(lang, "home.revText2")}
+            {pt(lang, "home.revText")} {pt(lang, "home.revText2")}
           </p>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -524,3 +521,4 @@ export default function Home() {
     </main>
   );
 }
+
