@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { Menu, Phone, Sparkles, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
 import { langNames, t, type Lang } from "../lib/locale";
 import { useLanguage } from "../lib/LanguageContext";
+import { PHONE_DISPLAY, telHref } from "../lib/contact";
 
 const linkHrefs = [
   "index.html#simulateur",
@@ -14,8 +15,8 @@ const linkHrefs = [
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <a href="index.html" className="flex items-center gap-2.5">
-      <span className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-nova-500 to-nova-700 shadow-lg shadow-nova-600/30">
-        <Sparkles className="h-5 w-5 text-white" strokeWidth={2.4} />
+      <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-nova-500 to-nova-800 shadow-lg shadow-nova-600/25">
+        <span className="text-[15px] font-extrabold tracking-tight text-white">N</span>
       </span>
       <span className={`text-lg font-extrabold tracking-tight ${light ? "text-white" : "text-nova-950"}`}>
         Prêt<span className="text-mint-500">Nova</span>
@@ -82,10 +83,10 @@ export default function Header() {
 
           <div className="hidden items-center gap-3 lg:flex">
             <a
-              href="tel:+33756916774"
+              href={telHref}
               className="flex items-center gap-2 text-sm font-semibold text-slate-700 transition hover:text-nova-700"
             >
-              <Phone className="h-4 w-4" /> 07 56 91 67 74
+              <Phone className="h-4 w-4 shrink-0" /> {PHONE_DISPLAY}
             </a>
             <a
               href="demande.html"
@@ -119,6 +120,12 @@ export default function Header() {
               </a>
             ))}
           </nav>
+          <a
+            href={telHref}
+            className="mb-3 flex items-center gap-2 px-3 text-sm font-semibold text-slate-700"
+          >
+            <Phone className="h-4 w-4 shrink-0" /> {PHONE_DISPLAY}
+          </a>
           <a
             href="demande.html"
             onClick={() => setOpen(false)}

@@ -333,7 +333,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Gestion des cookies",
     "footer.legalInfo": "Information précontractuelle",
     "footer.legalClaims": "Réclamations & médiation",
-    "footer.demo": "Site de démonstration.",
+    "footer.demo": "Un crédit vous engage et doit être remboursé.",
     "footer.exemple":
       "Exemple représentatif : prêt personnel de 1 000 € sur 18 mois, TANN fixe 10,700 %, TAEG 14,3 %, 18 mensualités de 62,06 €, MTIC 1 139,69 € (intérêts 117,01 €, droits de timbre 5,08 €, frais 17,60 €). Un crédit vous engage et doit être remboursé. Offre soumise à étude et acceptation.",
   },
@@ -668,7 +668,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Gestión de cookies",
     "footer.legalInfo": "Información precontractual",
     "footer.legalClaims": "Reclamaciones y mediación",
-    "footer.demo": "Sitio de demostración.",
+    "footer.demo": "Un crédito le compromete y debe reembolsarse.",
     "footer.exemple":
       "Ejemplo representativo: préstamo personal de 1 000 € a 18 meses, TANN fijo 10,700 %, TAEG 14,3 %, 18 cuotas de 62,06 €, MTIC 1 139,69 € (intereses 117,01 €, impuestos de timbre 5,08 €, comisiones 17,60 €). Un crédito le compromete y debe reembolsarse. Oferta sujeta a estudio y aceptación.",
   },
@@ -1001,7 +1001,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Správa cookies",
     "footer.legalInfo": "Predzmluvné informácie",
     "footer.legalClaims": "Reklamácie a mediácia",
-    "footer.demo": "Demonštračná stránka.",
+    "footer.demo": "Úver vás zaväzuje a musí byť splatený.",
     "footer.exemple":
       "Reprezentatívny príklad: osobná pôžička 1 000 € na 18 mesiacov, pevný TANN 10,700 %, TAEG 14,3 %, 18 splátok po 62,06 €, MTIC 1 139,69 € (úroky 117,01 €, kolky 5,08 €, poplatky 17,60 €). Úver vás zaväzuje a musí byť splatený. Ponuka podlieha posúdeniu a schváleniu.",
   },
@@ -1334,7 +1334,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Cookie-Verwaltung",
     "footer.legalInfo": "Vorvertragliche Informationen",
     "footer.legalClaims": "Beschwerden & Vermittlung",
-    "footer.demo": "Demonstrationsseite.",
+    "footer.demo": "Ein Kredit verpflichtet und muss zurückgezahlt werden.",
     "footer.exemple":
       "Repräsentatives Beispiel: Privatdarlehen über 1.000 € auf 18 Monate, fester TANN 10,700 %, TAEG 14,3 %, 18 Raten à 62,06 €, MTIC 1.139,69 € (Zinsen 117,01 €, Stempelsteuer 5,08 €, Gebühren 17,60 €). Ein Kredit verpflichtet und muss zurückgezahlt werden. Angebot vorbehaltlich Prüfung und Annahme.",
   },
@@ -1667,7 +1667,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Cookiebeheer",
     "footer.legalInfo": "Precontractuele informatie",
     "footer.legalClaims": "Klachten & bemiddeling",
-    "footer.demo": "Demosite.",
+    "footer.demo": "Een krediet verbindt u en moet worden terugbetaald.",
     "footer.exemple":
       "Representatief voorbeeld: persoonlijke lening van 1 000 € op 18 maanden, vaste TANN 10,700 %, TAEG 14,3 %, 18 maandlasten van 62,06 €, MTIC 1 139,69 € (interesten 117,01 €, zegelrechten 5,08 €, kosten 17,60 €). Een krediet verbindt u en moet worden terugbetaald. Aanbod onder voorbehoud van onderzoek en aanvaarding.",
   },
@@ -2001,7 +2001,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Gestão de cookies",
     "footer.legalInfo": "Informação pré-contratual",
     "footer.legalClaims": "Reclamações e mediação",
-    "footer.demo": "Site de demonstração.",
+    "footer.demo": "Um crédito obriga-o e deve ser reembolsado.",
     "footer.exemple":
       "Exemplo representativo: empréstimo pessoal de 1 000 € a 18 meses, TANN fixo 10,700 %, TAEG 14,3 %, 18 mensalidades de 62,06 €, MTIC 1 139,69 € (juros 117,01 €, imposto de selo 5,08 €, comissões 17,60 €). Um crédito obriga-o e deve ser reembolsado. Oferta sujeita a análise e aceitação.",
   },
@@ -2335,7 +2335,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalCookies": "Gestione dei cookie",
     "footer.legalInfo": "Informazione precontrattuale",
     "footer.legalClaims": "Reclami e mediazione",
-    "footer.demo": "Sito dimostrativo.",
+    "footer.demo": "Un credito ti impegna e deve essere rimborsato.",
     "footer.exemple":
       "Esempio rappresentativo: prestito personale di 1 000 € su 18 mesi, TANN fisso 10,700 %, TAEG 14,3 %, 18 rate da 62,06 €, MTIC 1 139,69 € (interessi 117,01 €, imposta di bollo 5,08 €, spese 17,60 €). Un credito ti impegna e deve essere rimborsato. Offerta soggetta a valutazione e accettazione.",
   },

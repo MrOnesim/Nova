@@ -66,7 +66,7 @@ export default function Home() {
           feesAndCommissionsSpecification: "https://pretnova.example/information-precontractuelle",
           contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+33-7-56-91-67-74",
+            telephone: "+34-742-008-4822",
             contactType: "customer service",
             availableLanguage: ["French"],
           },
@@ -132,7 +132,7 @@ export default function Home() {
                     key={label as string}
                     className="flex items-center gap-2 text-sm font-semibold text-slate-700"
                   >
-                    <I className="h-4.5 w-4.5 text-mint-500" />
+                    <I className="h-[18px] w-[18px] shrink-0 text-mint-500" />
                     {label as string}
                   </span>
                 );
@@ -280,8 +280,8 @@ export default function Home() {
                 className="reveal group rounded-3xl border border-slate-200/80 bg-white p-7 transition hover:-translate-y-1 hover:border-nova-200 hover:shadow-[0_28px_60px_-32px_rgba(14,42,114,0.4)]"
                 style={{ animationDelay: `${i * 70}ms` }}
               >
-                <span className="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-nova-50 p-3.5 text-nova-600 transition group-hover:bg-nova-600 group-hover:text-white">
-                  <Icon className="h-6 w-6" strokeWidth={2.2} />
+                <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-nova-50 text-nova-600 transition group-hover:bg-nova-600 group-hover:text-white">
+                  <Icon className="h-6 w-6 shrink-0" strokeWidth={2.2} />
                 </span>
                 <h3 className="mt-5 text-lg font-bold text-nova-950">{pt(lang, f.titleKey)}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{pt(lang, f.textKey)}</p>

@@ -28,6 +28,7 @@ import { validateEmail, validateIBAN, validatePhone } from "../lib/validate";
 import { detectCountry, getCountryByName, countryNames, t } from "../lib/locale";
 import { fmt, pt } from "../lib/content";
 import { useLanguage } from "../lib/LanguageContext";
+import { whatsappUrl } from "../lib/contact";
 
 const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -319,9 +320,9 @@ export default function Apply() {
               </p>
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a
-                  href={`https://wa.me/33756916774?text=${encodeURIComponent(
+                  href={whatsappUrl(
                     `Bonjour, je viens de soumettre une demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} de ${euro(form.amount, 0)} sur ${form.months} mois.\n\nRéf. dossier : NOVA-${refNumber}\nMensualité : ${euro(sim.monthly)}\nMTIC : ${euro(sim.mtic)}\nTAEG : ${nf(sim.taeg, 1)} %\n\nPièces jointes :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter à ${form.email} ou au ${form.phone}.`
-                  )}`}
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-emerald-600/25 transition hover:-translate-y-0.5 hover:bg-emerald-700"
@@ -332,7 +333,7 @@ export default function Apply() {
                 <a
                   href={`mailto:?subject=${encodeURIComponent(`Demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} - Nova`)}&body=${encodeURIComponent(
                     `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : NOVA-${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nPièces jointes à ajouter :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter.\nCordialement`
-                  )}`}
+                  )}
                   className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition hover:-translate-y-0.5 hover:bg-rose-700"
                 >
                   <Mail className="h-4 w-4" />
@@ -621,7 +622,7 @@ export default function Apply() {
                               : "border-slate-200 text-slate-600 hover:border-nova-300"
                           }`}
                         >
-                          <o.icon className={`h-4 w-4 ${active ? "text-nova-600" : "text-slate-400"}`} />
+                          <o.icon className={`h-4 w-4 shrink-0 ${active ? "text-nova-600" : "text-slate-400"}`} />
                           {o.label}
                         </button>
                       );

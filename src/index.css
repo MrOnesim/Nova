@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --spacing-18: 4.5rem;
+  --spacing-30: 7.5rem;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --color-nova-50: #eef6ff;
   --color-nova-100: #d9ebff;
