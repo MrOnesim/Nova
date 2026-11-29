@@ -4,6 +4,7 @@ import { ArrowRight, ChevronDown, Search } from "lucide-react";
 import { Eyebrow } from "../components/ui";
 import { faqs, photos } from "../data";
 import { fmt, pt } from "../lib/content";
+import { EMAIL, PHONE_DISPLAY } from "../lib/contact";
 import { useLanguage } from "../lib/LanguageContext";
 
 export default function Faq() {

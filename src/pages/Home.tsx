@@ -70,7 +70,7 @@ export default function Home() {
           feesAndCommissionsSpecification: "https://pretnova.es/information-precontractuelle",
           contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+34-742-008-4822",
+            telephone: "+34-742-08-48-22",
             contactType: "customer service",
             availableLanguage: ["Spanish", "French"],
             hoursAvailable: "Mo-Sa 09:00-19:00",
