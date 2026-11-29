@@ -1,7 +1,7 @@
 /** Contact unique — WhatsApp / téléphone affiché partout sur le site. */
-export const PHONE_E164 = "+347420084822";
-export const PHONE_DIGITS = "347420084822";
-export const PHONE_DISPLAY = "+34 742 008 4822";
+export const PHONE_E164 = "+34742084822";
+export const PHONE_DIGITS = "34742084822";
+export const PHONE_DISPLAY = "+34 742 08 48 22";
 export const EMAIL = "contacto@pretnova.es";
 export const DPO_EMAIL = "privacidad@pretnova.es";
 export const CLAIMS_EMAIL = "reclamaciones@pretnova.es";
