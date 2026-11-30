@@ -38,3 +38,13 @@ export async function createUploadUrl(key: string, contentType: string, size: nu
     { expiresIn },
   );
 }
+
+export async function createDownloadUrl(key: string, expiresIn = 3600): Promise<string> {
+  const { client, bucket: bucketName } = getClient();
+  const { GetObjectCommand } = await import("@aws-sdk/client-s3");
+  return getSignedUrl(
+    client,
+    new GetObjectCommand({ Bucket: bucketName, Key: key }),
+    { expiresIn },
+  );
+}

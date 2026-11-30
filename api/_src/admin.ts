@@ -411,8 +411,24 @@ export async function handleAdminGet(req: VercelRequest, res: VercelResponse) {
       return res.status(404).json({ error: "Not found" });
     }
 
+    const row = rows[0];
+    // Generate presigned download URLs for documents (if storage is configured)
+    try {
+      const { createDownloadUrl } = await import("./b2");
+      const docs = Array.isArray(row.documents) ? row.documents : [];
+      for (const d of docs) {
+        if (d.storage_key) {
+          try { d.url = await createDownloadUrl(d.storage_key); }
+          catch { d.url = null; }
+        }
+      }
+      row.documents = docs;
+    } catch {
+      // Storage not configured — documents returned without URLs
+    }
+
     log.info("Admin get application", { id });
-    return res.status(200).json(rows[0]);
+    return res.status(200).json(row);
   } catch (error) {
     log.error("Admin get error", { error: error as Error });
     return res.status(500).json({ error: "Internal error" });
@@ -442,7 +458,7 @@ export async function handleAdminUpdateStatus(req: VercelRequest, res: VercelRes
 
   try {
     const { rows } = await pool.query(`
-      UPDATE applications SET status = $1, updated_at = NOW()
+      UPDATE applications SET status = $1
       WHERE id = $2
       RETURNING id, ref_number, status
     `, [status, id]);
