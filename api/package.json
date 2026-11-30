@@ -2,9 +2,8 @@
   "name": "pretnova-api",
   "private": true,
   "version": "1.0.0",
-  "type": "module",
   "engines": {
-    "node": "20.x"
+    "node": "24.x"
   },
   "scripts": {
     "typecheck": "tsc --noEmit"

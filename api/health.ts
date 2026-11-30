@@ -4,9 +4,9 @@
  */
 
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { getPool } from "../src/db";
-import { checkNotificationHealth } from "../src/notifications";
-import { logger } from "../src/logger";
+import { getPool } from "./_src/db";
+import { checkNotificationHealth } from "./_src/notifications";
+import { logger } from "./_src/logger";
 
 // Helper to safely get header from VercelRequest
 function getHeader(req: VercelRequest, name: string): string | undefined {

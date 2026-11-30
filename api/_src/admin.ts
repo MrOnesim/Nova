@@ -22,7 +22,9 @@ function toRequest(req: VercelRequest): Request {
     if (typeof value === "string") headers[key] = value;
     else if (Array.isArray(value)) headers[key] = value[0];
   }
-  return new Request(req.url || "", {
+  const url = req.url || "/";
+  const absoluteUrl = url.startsWith("http") ? url : `https://localhost${url.startsWith("/") ? "" : "/"}${url}`;
+  return new Request(absoluteUrl, {
     method: req.method,
     headers,
     body: req.method !== "GET" && req.method !== "HEAD" ? JSON.stringify(req.body) : undefined,
@@ -259,10 +261,11 @@ export async function handleAdminStats(req: VercelRequest, res: VercelResponse) 
       // Conversion funnel (applications with documents vs without)
       pool.query(`
         SELECT
-          COUNT(*) as started,
-          COUNT(*) FILTER (WHERE status = 'completed') as completed,
-          COUNT(*) FILTER (EXISTS (SELECT 1 FROM documents WHERE application_id = applications.id)) as with_documents
-        FROM applications
+          COUNT(DISTINCT a.id) as started,
+          COUNT(DISTINCT a.id) FILTER (WHERE a.status = 'completed') as completed,
+          COUNT(DISTINCT a.id) FILTER (WHERE d.id IS NOT NULL) as with_documents
+        FROM applications a
+        LEFT JOIN documents d ON d.application_id = a.id
       `),
     ]);
 

@@ -1,9 +1,9 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { applicationSchema, type ApplicationInput } from "../src/validation";
-import { getPool } from "../src/db";
-import { dispatchNotifications } from "../src/notifications";
-import { applicationRateLimiter } from "../src/rateLimit";
-import { logger } from "../src/logger";
+import { applicationSchema, type ApplicationInput } from "./_src/validation";
+import { getPool } from "./_src/db";
+import { dispatchNotifications } from "./_src/notifications";
+import { applicationRateLimiter } from "./_src/rateLimit";
+import { logger } from "./_src/logger";
 
 const newRefNumber = () => `NOVA-${String(Math.floor(Math.random() * 900000) + 100000)}`;
 
@@ -21,7 +21,9 @@ function toRequest(req: VercelRequest): Request {
     if (typeof value === "string") headers[key] = value;
     else if (Array.isArray(value)) headers[key] = value[0];
   }
-  return new Request(req.url || "", {
+  const url = req.url || "/";
+  const absoluteUrl = url.startsWith("http") ? url : `https://localhost${url.startsWith("/") ? "" : "/"}${url}`;
+  return new Request(absoluteUrl, {
     method: req.method,
     headers,
     body: req.method !== "GET" && req.method !== "HEAD" ? JSON.stringify(req.body) : undefined,

@@ -4,7 +4,7 @@
  */
 
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { handleAdminList, handleAdminStats, handleAdminExport, handleAdminGet, handleAdminUpdateStatus } from "../src/admin";
+import { handleAdminList, handleAdminStats, handleAdminExport, handleAdminGet, handleAdminUpdateStatus } from "./_src/admin";
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   const path = req.url || "";

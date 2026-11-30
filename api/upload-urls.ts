@@ -1,7 +1,7 @@
 import { randomUUID } from "crypto";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { uploadRequestSchema } from "../src/validation";
-import { createUploadUrl } from "../src/b2";
+import { uploadRequestSchema } from "./_src/validation";
+import { createUploadUrl } from "./_src/b2";
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== "POST") {
