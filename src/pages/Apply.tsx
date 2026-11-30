@@ -28,7 +28,7 @@ import { detectCountry, getCountryByName, countryNames, t } from "../lib/locale"
 import { fmt, pt } from "../lib/content";
 import { useLanguage } from "../lib/LanguageContext";
 import { whatsappUrl } from "../lib/contact";
-import { apiEnabled, requestUploadUrls, submitApplication, uploadToStorage, type ApiFile } from "../lib/api";
+import { apiEnabled, requestUploadUrls, submitApplication, uploadToStorage, type ApiFile, type UploadTarget } from "../lib/api";
 
 const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -194,11 +194,16 @@ export default function Apply() {
           if (form.identityVerso) items.push({ kind: "identity_verso", file: form.identityVerso });
           if (form.incomeFile) items.push({ kind: "income", file: form.incomeFile });
 
-          const targets = items.length
-            ? await requestUploadUrls(items.map((i) => ({ kind: i.kind, name: i.file.name, type: i.file.type, size: i.file.size })))
-            : [];
-
-          await Promise.all(targets.map((t, i) => uploadToStorage(t, items[i].file)));
+          let targets: UploadTarget[] = [];
+          try {
+            targets = items.length
+              ? await requestUploadUrls(items.map((i) => ({ kind: i.kind, name: i.file.name, type: i.file.type, size: i.file.size })))
+              : [];
+            await Promise.all(targets.map((t, i) => uploadToStorage(t, items[i].file)));
+          } catch (uploadErr) {
+            console.warn("Upload des pieces jointes impossible, envoi sans documents", uploadErr);
+            targets = [];
+          }
 
           const res = await submitApplication({
             kind: form.kind,
@@ -230,8 +235,8 @@ export default function Apply() {
               kind: t.kind,
               key: t.key,
               name: t.name,
-              mime: items[i].file.type,
-              size: items[i].file.size,
+              mime: items[i]?.file?.type ?? t.kind,
+              size: items[i]?.file?.size ?? 0,
             })),
           });
           setRefNumber(res.refNumber);
