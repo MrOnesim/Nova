@@ -29,6 +29,7 @@ import { detectCountry, getCountryByName, countryNames, t } from "../lib/locale"
 import { fmt, pt } from "../lib/content";
 import { useLanguage } from "../lib/LanguageContext";
 import { whatsappUrl } from "../lib/contact";
+import { apiEnabled, requestUploadUrls, submitApplication, uploadToStorage, type ApiFile } from "../lib/api";
 
 const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -95,7 +96,7 @@ export default function Apply() {
   const [sent, setSent] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const refNumber = `NOVA-${String(Math.floor(Math.random() * 900000) + 100000)}`;
+  const [refNumber, setRefNumber] = useState(() => `NOVA-${String(Math.floor(Math.random() * 900000) + 100000)}`);
   const [form, setForm] = useState<Form>({
     kind: prefill?.kind ?? "personnel",
     profile: prefill?.profile ?? "particuliers",
@@ -176,11 +177,72 @@ export default function Apply() {
     if (step === 3) {
       setSubmitting(true);
       window.scrollTo({ top: 120, behavior: "smooth" });
-      setTimeout(() => {
+      const finish = () => {
         setSubmitting(false);
         setSent(true);
         window.scrollTo({ top: 0, behavior: "smooth" });
-      }, 2500);
+      };
+
+      if (!apiEnabled) {
+        setTimeout(finish, 2500);
+        return;
+      }
+
+      (async () => {
+        try {
+          const items: { kind: ApiFile["kind"]; file: File }[] = [];
+          if (form.identityRecto) items.push({ kind: "identity_recto", file: form.identityRecto });
+          if (form.identityVerso) items.push({ kind: "identity_verso", file: form.identityVerso });
+          if (form.incomeFile) items.push({ kind: "income", file: form.incomeFile });
+
+          const targets = items.length
+            ? await requestUploadUrls(items.map((i) => ({ kind: i.kind, name: i.file.name, type: i.file.type, size: i.file.size })))
+            : [];
+
+          await Promise.all(targets.map((t, i) => uploadToStorage(t, items[i].file)));
+
+          const res = await submitApplication({
+            kind: form.kind,
+            profile: form.profile,
+            purpose: form.purpose,
+            amount: form.amount,
+            months: form.months,
+            monthly: sim.monthly,
+            tann: sim.tann,
+            taeg: sim.taeg,
+            mtic: sim.mtic,
+            civility: form.civility,
+            firstName: form.firstName,
+            lastName: form.lastName,
+            email: form.email,
+            phone: form.phone,
+            birth: form.birth,
+            country: form.country,
+            city: form.city,
+            employment: form.employment,
+            seniority: form.seniority,
+            income: Number(form.income) || 0,
+            charges: Number(form.charges) || 0,
+            housing: form.housing,
+            iban: form.iban,
+            consent: form.consent,
+            marketing: form.marketing,
+            documents: targets.map((t, i) => ({
+              kind: t.kind,
+              key: t.key,
+              name: t.name,
+              mime: items[i].file.type,
+              size: items[i].file.size,
+            })),
+          });
+          setRefNumber(res.refNumber);
+          finish();
+        } catch (err) {
+          console.error(err);
+          setSubmitting(false);
+          setErrors((e) => ({ ...e, submit: "Échec de l'envoi. Vérifiez votre connexion puis réessayez." }));
+        }
+      })();
       return;
     }
     setStep((s) => s + 1);
@@ -322,7 +384,7 @@ export default function Apply() {
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a
                   href={whatsappUrl(
-                    `Hola, acabo de enviar una solicitud (ref. ${refNumber}). No enviaré DNI por este chat.`,
+                    `Bonjour, je viens de soumettre une demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} de ${euro(form.amount, 0)} sur ${form.months} mois.\n\nRéf. dossier : ${refNumber}\nMensualité : ${euro(sim.monthly)}\nMTIC : ${euro(sim.mtic)}\nTAEG : ${nf(sim.taeg, 1)} %\n\nPièces jointes :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter à ${form.email} ou au ${form.phone}.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -333,7 +395,7 @@ export default function Apply() {
                 </a>
                 <a
                   href={`mailto:?subject=${encodeURIComponent(`Demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} - Nova`)}&body=${encodeURIComponent(
-                    `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : NOVA-${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nNo enviaré documentos de identidad por correo. Esperaré el canal seguro.\n\nGracias.`
+                    `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : ${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nPièces jointes à ajouter :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter.\nCordialement`
                   )}`}
                   className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition hover:-translate-y-0.5 hover:bg-rose-700"
                 >
@@ -834,6 +896,9 @@ export default function Apply() {
               >
                 <ArrowLeft className="h-4 w-4" /> Précédent
               </button>
+              {errors.submit && (
+                <p className="max-w-xs text-right text-sm font-semibold text-rose-600">{errors.submit}</p>
+              )}
               <button
                 onClick={next}
                 className="group inline-flex items-center gap-2 rounded-2xl bg-nova-600 px-7 py-3.5 font-bold text-white shadow-lg shadow-nova-600/25 transition hover:-translate-y-0.5 hover:bg-nova-700"
