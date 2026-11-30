@@ -17,7 +17,6 @@ import {
   PartyPopper,
   Phone,
   ShieldCheck,
-  Sparkles,
   Upload,
   User,
   Wallet,
@@ -913,7 +912,6 @@ export default function Apply() {
           <aside className="h-fit space-y-4 lg:sticky lg:top-28">
             <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-nova-950 to-nova-800 text-white">
               <div className="flex items-center gap-2 bg-amber-400 px-4 py-2">
-                <Sparkles className="h-3.5 w-3.5 text-amber-900" />
                 <p className="text-[10px] font-extrabold tracking-wider text-amber-900 uppercase">
                   {pt(lang, "apply.promoBanner")}
                 </p>

@@ -17,7 +17,6 @@ import {
   Package,
   Plane,
   ShieldCheck,
-  Sparkles,
   Store,
   TrendingUp,
   User,
@@ -340,7 +339,6 @@ export default function Simulator({
         <div className="flex flex-col gap-4">
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_24px_70px_-40px_rgba(14,42,114,0.5)]">
             <div className="flex items-center gap-2 bg-gradient-to-r from-amber-400 to-amber-300 px-5 py-2.5">
-              <Sparkles className="h-3.5 w-3.5 text-amber-900" />
               <p className="text-[11px] font-extrabold tracking-wider text-amber-900 uppercase">
                 {pt(lang, "sim.promo")}
               </p>
