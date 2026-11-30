@@ -65,7 +65,7 @@ export async function requestUploadUrls(files: ApiFile[]): Promise<UploadTarget[
 
 export async function uploadToStorage(target: UploadTarget, file: File): Promise<void> {
   const res = await fetch(target.url, {
-    method: "PUT",
+    method: "POST",
     headers: { "Content-Type": file.type },
     body: file,
   });

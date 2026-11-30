@@ -13,14 +13,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(400).json({ error: "Invalid request", details: parsed.error.flatten() });
     }
 
-    const base = (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "") || "";
-
     const uploads = parsed.data.files.map((f) => {
       const key = randomUUID();
       return {
         kind: f.kind,
         key,
-        url: `${base}/api/upload/${key}`,
+        url: `/api/upload/${key}`,
         name: f.name,
       };
     });
