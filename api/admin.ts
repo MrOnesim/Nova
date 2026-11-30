@@ -10,27 +10,33 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const path = req.url || "";
   const method = req.method || "GET";
 
+  // Support both path-based and query-based routing
+  // Path-based: /api/admin/stats, /api/admin/export, /api/admin/applications/:id, /api/admin/applications/:id/status
+  // Query-based: /api/admin?route=stats, /api/admin?route=application&id=123, etc.
+
+  const route = (req.query.route as string) || "";
+
   // /api/admin/stats
-  if (path.includes("/stats")) {
+  if (path.includes("/stats") || route === "stats") {
     return handleAdminStats(req, res);
   }
 
   // /api/admin/export
-  if (path.includes("/export")) {
+  if (path.includes("/export") || route === "export") {
     return handleAdminExport(req, res);
   }
 
   // /api/admin/applications/:id/status (PATCH)
   const statusMatch = path.match(/\/applications\/([^\/]+)\/status/);
-  if (statusMatch && method === "PATCH") {
-    req.query = { ...req.query, id: statusMatch[1] };
+  if ((statusMatch && method === "PATCH") || (route === "status" && method === "PATCH")) {
+    if (statusMatch) req.query = { ...req.query, id: statusMatch[1] };
     return handleAdminUpdateStatus(req, res);
   }
 
   // /api/admin/applications/:id (GET)
   const idMatch = path.match(/\/applications\/([^\/]+)$/);
-  if (idMatch && method === "GET") {
-    req.query = { ...req.query, id: idMatch[1] };
+  if ((idMatch && method === "GET") || (route === "application" && method === "GET")) {
+    if (idMatch) req.query = { ...req.query, id: idMatch[1] };
     return handleAdminGet(req, res);
   }
 

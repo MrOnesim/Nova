@@ -124,7 +124,7 @@ export default function Admin() {
   const fetchDetail = async (id: number) => {
     setDetailLoading(true);
     try {
-      const res = await fetch(`${base}/api/admin/applications/${id}`, { headers: authHeaders });
+      const res = await fetch(`${base}/api/admin?route=application&id=${id}`, { headers: authHeaders });
       if (res.ok) setSelected(await res.json());
     } catch (e) {
       console.error(e);
@@ -135,7 +135,7 @@ export default function Admin() {
 
   const updateStatus = async (id: number, status: string) => {
     try {
-      const res = await fetch(`${base}/api/admin/applications/${id}/status`, {
+      const res = await fetch(`${base}/api/admin?route=status&id=${id}`, {
         method: "PATCH",
         headers: { ...authHeaders, "Content-Type": "application/json" },
         body: JSON.stringify({ status }),
