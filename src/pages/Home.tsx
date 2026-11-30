@@ -96,9 +96,6 @@ export default function Home() {
 
         <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <Eyebrow>
-              <span className="h-1.5 w-1.5 rounded-full bg-mint-500" /> {pt(lang, "home.eyebrow")}
-            </Eyebrow>
             <h1 className="mt-6 text-4xl leading-[1.05] font-extrabold tracking-tight text-nova-950 sm:text-5xl lg:text-6xl">
               {pt(lang, "home.h1a")}{" "}
               <span className="bg-gradient-to-r from-nova-600 to-mint-500 bg-clip-text text-transparent">
