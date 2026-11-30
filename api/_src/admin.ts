@@ -416,7 +416,7 @@ export async function handleAdminGet(req: VercelRequest, res: VercelResponse) {
     const docs = Array.isArray(row.documents) ? row.documents : [];
     for (const d of docs) {
       if (d.storage_key) {
-        d.url = `/api/files/${d.storage_key}`;
+        d.url = `/api/files?key=${d.storage_key}`;
       }
     }
     row.documents = docs;

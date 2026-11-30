@@ -18,7 +18,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return {
         kind: f.kind,
         key,
-        url: `/api/upload/${key}`,
+        url: `/api/upload?key=${key}`,
         name: f.name,
       };
     });

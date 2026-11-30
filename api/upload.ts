@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { getPool } from "../_src/db";
+import { getPool } from "./_src/db";
 
 export const config = {
   api: { bodyParser: false },
@@ -18,7 +18,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   try {
     const contentType = (req.headers["content-type"] as string) || "application/octet-stream";
 
-    // Read raw body from stream (bodyParser disabled)
     const chunks: Buffer[] = [];
     for await (const chunk of req) {
       chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
