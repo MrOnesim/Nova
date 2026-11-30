@@ -412,20 +412,14 @@ export async function handleAdminGet(req: VercelRequest, res: VercelResponse) {
     }
 
     const row = rows[0];
-    // Generate presigned download URLs for documents (if storage is configured)
-    try {
-      const { createDownloadUrl } = await import("./b2");
-      const docs = Array.isArray(row.documents) ? row.documents : [];
-      for (const d of docs) {
-        if (d.storage_key) {
-          try { d.url = await createDownloadUrl(d.storage_key); }
-          catch { d.url = null; }
-        }
+    // Build download URLs for documents (files served via /api/files/:key)
+    const docs = Array.isArray(row.documents) ? row.documents : [];
+    for (const d of docs) {
+      if (d.storage_key) {
+        d.url = `/api/files/${d.storage_key}`;
       }
-      row.documents = docs;
-    } catch {
-      // Storage not configured — documents returned without URLs
     }
+    row.documents = docs;
 
     log.info("Admin get application", { id });
     return res.status(200).json(row);

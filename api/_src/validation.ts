@@ -4,7 +4,7 @@ const DOC_KINDS = ["identity_recto", "identity_verso", "income"] as const;
 
 export const FILE_TYPES = ["image/jpeg", "image/png", "application/pdf"] as const;
 
-export const MAX_FILE_SIZE = 10 * 1024 * 1024;
+export const MAX_FILE_SIZE = 4 * 1024 * 1024;
 
 const fileMeta = z.object({
   kind: z.enum(DOC_KINDS),

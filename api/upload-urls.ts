@@ -1,7 +1,6 @@
 import { randomUUID } from "crypto";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { uploadRequestSchema } from "./_src/validation";
-import { createUploadUrl } from "./_src/b2";
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== "POST") {
@@ -14,17 +13,19 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(400).json({ error: "Invalid request", details: parsed.error.flatten() });
     }
 
-    const folder = randomUUID();
-    const uploads = await Promise.all(
-      parsed.data.files.map(async (f) => {
-        const ext = f.name.split(".").pop()?.toLowerCase() || "bin";
-        const key = `applications/${folder}/${f.kind}-${randomUUID()}.${ext}`;
-        const url = await createUploadUrl(key, f.type, f.size);
-        return { kind: f.kind, key, url, name: f.name };
-      }),
-    );
+    const base = (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "") || "";
 
-    return res.status(200).json({ folder, uploads });
+    const uploads = parsed.data.files.map((f) => {
+      const key = randomUUID();
+      return {
+        kind: f.kind,
+        key,
+        url: `${base}/api/upload/${key}`,
+        name: f.name,
+      };
+    });
+
+    return res.status(200).json({ uploads });
   } catch (err) {
     console.error(err);
     return res.status(500).json({ error: "Internal error" });
